@@ -6,3 +6,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * Rhuancpq
 * CruxBox
 * rsathya4802
+* tr0id
