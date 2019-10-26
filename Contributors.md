@@ -19,3 +19,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * adrianca88
 * mast4461
 * andrey-starodubtsev
+* PalashBansal
