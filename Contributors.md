@@ -24,3 +24,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * babywashbear
 * swarupe
 * pathway27
+* thdankert
