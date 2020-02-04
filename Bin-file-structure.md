@@ -4,11 +4,11 @@ Monster/creature related bin file starts from **_short name_** of the creature e
 
 Creature animation frames are divided by sections. Each section could have up to 16 frames.
 
-Byte  1         : 0x01 (magic value)
-Bytes 2 - 4     : some creature related info ?
-Byte  5         : always 0xFF
-Bytes 6 - 277   : information about all animation sections (17 sections) such as frame offset for movement
-Bytes 278 - 821 : sequence of frames for each animation section (34 sections). Only values which are not equal to 0xFF used in animation
+- Byte  1         : 0x01 (magic value)
+- Bytes 2 - 4     : some creature related info ?
+- Byte  5         : always 0xFF
+- Bytes 6 - 277   : information about all animation sections (17 sections) such as frame offset for movement
+- Bytes 278 - 821 : sequence of frames for each animation section (34 sections). Only values which are not equal to 0xFF used in animation
 
 Information sections:
 1. ???
