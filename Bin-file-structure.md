@@ -21,8 +21,8 @@ Animation frame sections:
 4. stop movement
 5. some movement ???
 6. one cell full movement
-7. some movement ???
-8. static/selection frame (?)
+7. NOT IN USE (always empty)
+8. always frame ID 1
 9. idle animation 1
 10. idle animation 2
 11. idle animation 3
