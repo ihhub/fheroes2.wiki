@@ -11,13 +11,13 @@ Creature animation frames are divided by sections. Each section could have up to
 - Bytes 278 - 821 : sequence of frames for each animation section (34 sections). Only values which are not equal to 0xFF used in animation
 
 Information sections:
-1. ???
-2. ???
-3. sprite position offset by X axis
-4. ???
-5. ???
-6. ???
-7. ???
+1. sprite position offset by X axis for animation frame section 1
+2. sprite position offset by X axis for animation frame section 2
+3. sprite position offset by X axis for animation frame section 3
+4. sprite position offset by X axis for animation frame section 4
+5. sprite position offset by X axis for animation frame section 5
+6. sprite position offset by X axis for animation frame section 6
+7. sprite position offset by X axis for animation frame section 7
 8. ???
 9. ???
 10. ???
