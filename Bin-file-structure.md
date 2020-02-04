@@ -27,8 +27,8 @@ Animation frame sections:
 12. idle animation 4
 13. idle animation 5
 14. death animation
-15. ???
-16. ???
+15. got hit start
+16. got hit end
 17. single cell attack from bottom
 18. ending single cell attack from bottom
 19. double cell attack from bottom
