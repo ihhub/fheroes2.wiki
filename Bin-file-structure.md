@@ -31,7 +31,7 @@ Information sections:
 
 Animation frame sections:
 1. start flying
-2. static/selection frame
+2. static/selection frame (?)
 3. continuous movement or fly when a creature moves for long distance (?)
 4. stop movement
 5. one cell full movement
