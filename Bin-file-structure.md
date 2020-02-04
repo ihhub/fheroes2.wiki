@@ -37,7 +37,7 @@ Animation frame sections:
 5. some movement???
 6. one cell full movement
 7. ???
-8. ???
+8. static/selection frame (?)
 9. idle animation 1
 10. idle animation 2
 11. idle animation 3
@@ -58,9 +58,9 @@ Animation frame sections:
 26. ending single cell attack from top
 27. double cell attack from top
 28. ending double cell attack from top
-29. ???
-30. ???
-31. ???
-32. ???
-33. ???
-34. ???
+29. shoot from bottom
+30. ending shoot from bottom
+31. shoot in front
+32. ending shoot in front
+33. shoot from top
+34. ending shoot from top
