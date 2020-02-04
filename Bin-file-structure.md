@@ -7,7 +7,8 @@ Creature animation frames are divided by sections. Each section could have up to
 - Byte  1         : always 0x01 (magic value?)
 - Bytes 2 - 4     : some creature related info ?
 - Byte  5         : always 0xFF
-- Bytes 6 - 277   : information about all animation sections (17 sections) such as frame offset for movement
+- Bytes 6 - 242   : information about all animation sections (17 sections) such as frame offset for movement
+- Bytes 243 - 277 : amount of frame per each animation frame section (34 values in total)
 - Bytes 278 - 821 : sequence of frames for each animation section (34 sections). Only values which are not equal to 0xFF used in animation
 
 Information sections:
@@ -26,8 +27,6 @@ Information sections:
 13. ???
 14. ???
 15. ???
-16. ???
-17. ???
 
 Animation frame sections:
 1. start flying
