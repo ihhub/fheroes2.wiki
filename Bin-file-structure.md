@@ -34,8 +34,8 @@ Animation frame sections:
 2. static/selection frame (?)
 3. continuous movement or fly when a creature moves for long distance (?)
 4. stop movement
-5. one cell full movement
-6. ???
+5. ???
+6. one cell full movement
 7. ???
 8. ???
 9. idle animation 1
