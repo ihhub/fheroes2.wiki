@@ -1,3 +1,5 @@
+**This page contains incomplete information. Please inform us if you find something incorrect.**
+
 AGG file is an archive which contains multiple files. Bin files contain information related to displaying images (sprites) on screen.
 
 Monster/creature animation bin file starts from **_short name_** of the creature ending by **frm**. For example, goblnfrm.bin. The file name length is 12 characters. The size of this file is always **821** bytes.
