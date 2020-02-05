@@ -10,9 +10,9 @@ Creature animation frames are divided by sections. Each section could have up to
 - Bytes 1 - 3     : some creature related info ?
 - Byte  4         : always 0xFF
 - Bytes 5 - 116   : X-axis offset of frame for first 7 animation sections (16 values/bytes per section)
-- Bytes 117 - 136 : ???
-- Bytes 137 - 152 : 4 bytes (unsigned int) values of frame frequency in ms (???). Eg. 350, 1000, 750.
-- Bytes 153 - 242 : ???
+- Bytes 117 - 137 : ???
+- Bytes 138 - 153 : 4 bytes (unsigned int, each 4 bytes) values of frame frequency in ms (???). Eg. 350, 1000, 750.
+- Bytes 154 - 242 : ???
 - Bytes 243 - 276 : amount of frames per each animation frame section (34 values in total)
 - Bytes 277 - 820 : sequence of frame IDs for each animation section (34 sections). Only values which not equal to 0xFF are used in animation
 
