@@ -1,0 +1,3 @@
+Each pull request goes through code style formatting check (**STATIC_ANALYSIS** job in [Travis-CI](https://travis-ci.org/ihhub/penguinV)) to make sure that suggested code is up to our coding standards. In any case we don't strictly enforce to follow coding rules in some situations :)
+
+We use [Clang format](http://releases.llvm.org/3.9.0/tools/clang/docs/ClangFormatStyleOptions.html) coding style. Please refer to [clang-format file](https://github.com/ihhub/fheroes2/blob/master/.clang-format) for more information.
