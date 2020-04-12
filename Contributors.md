@@ -27,3 +27,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * thdankert
 * vasilenkoalexey
 * werfu
+* taeber
