@@ -14,7 +14,7 @@ version 0.7 (18th April 2020)
 - update cursor while stopping hero's movement
 - add monster animation to castle's well
 - set correct animation speed
-- fix scrolling behaviour and add diagonal scrolling
+- fix scrolling behavior and add diagonal scrolling
 - display recruit monster window even for 0 creatures
 - fix castle well UI elements
 - show hero movement arrow icons with proper colors
@@ -61,7 +61,7 @@ version 0.7 (18th April 2020)
 - show disabled "Continue Movement" button for castle 
 - fix number of monsters being displayed in black box
 - add a script to download a demo version of the original game
-- set default display size to 640x480
+- set default display size to 640x480 pixels
 - fix Windows build
 
 30th August 2019
