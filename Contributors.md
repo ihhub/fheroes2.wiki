@@ -28,3 +28,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * vasilenkoalexey
 * werfu
 * taeber
+* vanfanel
