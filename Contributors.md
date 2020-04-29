@@ -29,3 +29,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * werfu
 * taeber
 * vanfanel
+* shprotru
