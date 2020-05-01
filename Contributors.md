@@ -31,4 +31,4 @@ All contributions are very welcomed and every contributor must be awarded by put
 * vanfanel
 * shprotru
 
-Special thanks to Branikolog for an extensive testing.
+Special thanks to **Branikolog** for an extensive testing.
