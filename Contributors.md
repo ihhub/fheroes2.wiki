@@ -30,5 +30,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * taeber
 * vanfanel
 * shprotru
+* idshibanov
 
 Special thanks to **Branikolog** for an extensive testing.
