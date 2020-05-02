@@ -6,15 +6,22 @@ Monster/creature animation bin file starts from **_short name_** of the creature
 
 Creature animation frames are divided by sections. Each section could have up to 16 frames.
 
-- Byte  0         : always 0x01 (magic value?)
-- Bytes 1 - 3     : some creature related info ?
-- Byte  4         : always 0xFF
-- Bytes 5 - 116   : X-axis offset of frame for first 7 animation sections (16 values/bytes per section)
-- Bytes 117 - 137 : ??? (color replacements, perhaps)
-- Bytes 138 - 153 : 4 bytes (unsigned int, each 4 bytes) values of frame frequency in ms (???). Eg. 350, 1000, 750.
-- Bytes 154 - 242 : ??? (color replacements, perhaps)
-- Bytes 243 - 276 : amount of frames per each animation frame section (34 values in total)
-- Bytes 277 - 820 : sequence of frame IDs for each animation section (34 sections). Only values which not equal to 0xFF are used in animation
+- Byte  0         : always 0x01 (magic value) [*uint8_t*]
+- Bytes 1 - 4     : x and y position of creature's eyes [*int16_t*]
+- Bytes 5 - 116   : X-axis offset of frame for first 7 animation sections (16 values/bytes per section) [*uint8_t*]
+- Byte 117        : number of idle animations (used for verification) [*uint8_t*]
+- Bytes 118 - 137 : probabilities of choosing specific idle animation [*float*]
+- Bytes 138 - 157 : intended delay (?) for each idle animation [*uint32_t*]
+- Bytes 158 - 161 : delay between idle animations (?) [*uint32_t*]
+- Bytes 162 - 165 : walking animation speed to move 1 hex, in ms [*uint32_t*]
+- Bytes 166 - 169 : shooting animation speed, ms [*uint32_t*]
+- Bytes 170 - 173 : flying animation speed, pixels per sec (?) [*uint32_t*]
+- Bytes 174 - 185 : projectile start offset [x, y] for 3 directions [*int16_t*]
+- Byte 186        : number of projectile animation sprites [*uint8_t*]
+- Bytes 187 - 234 : 12 angles at which projectile sprite should be used [*float*]
+- Bytes 235 - 242 : x and y position of creature's count box [*int32_t*]
+- Bytes 243 - 276 : amount of frames per each animation frame section (34 values in total) [*uint8_t*]
+- Bytes 277 - 820 : sequence of frame IDs for each animation section (34 sections). Only values which not equal to 0xFF are used in animation [*uint8_t*]
 
 Animation frame sections:
 1. start flying
@@ -51,3 +58,5 @@ Animation frame sections:
 32. ending shoot in front
 33. shoot from top
 34. ending shoot from top
+
+Special thanks to **idshibanov** for providing missing info regarding file structure.
