@@ -59,4 +59,12 @@ Animation frame sections:
 33. shoot from top
 34. ending shoot from top
 
+X-axis offset for animations (all zeros for flying monsters):
+1. start movement
+2. static/selection frame (?)
+3. continuous movement or fly when a creature moves for long distance (?)
+4. stop movement
+5. some movement ???
+6. one cell full movement
+
 Special thanks to **idshibanov** for providing missing info regarding file structure.
