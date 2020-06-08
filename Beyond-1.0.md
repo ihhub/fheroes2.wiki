@@ -13,6 +13,8 @@ In opposite to previous paragraph we agree that the balance in the game between 
 
 # Spells
 ### Mass Bloodlust
+![image](https://user-images.githubusercontent.com/19829520/84051266-755d3580-a9e1-11ea-9a68-08706569cde7.png)
+
 Adds +3 to the creatures’ Attack skill. Combat spell, costs 10 spell points and affects all allies for one round per level.
 
 ***
