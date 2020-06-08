@@ -8,3 +8,15 @@ To make any changes we must remember our limitations in graphics. We do not have
 Any modifications in existing balance of the game are strictly prohibited. Monster statistics, building statistics, monster behavior or logic of existing spells, moves and animations must be untouched. There could be few exceptions in skills, spells, monster abilities or animations but such ideas must have a solid reason for it. A proposed idea with such change must contain a proper explanation of existing behavior, the reason of changing it and the effect of this change on existing game balance.
 
 In opposite to previous paragraph we agree that the balance in the game between fractions is noticeable and could be changed by adding **new** monsters / buildings / spells / events.
+
+***
+
+# Spells
+### Mass Bloodlust
+Adds +3 to the creatures’ Attack skill. Combat spell, costs 10 spell points and affects all allies for one round per level.
+
+***
+# Creatures
+
+***
+# Buildings
