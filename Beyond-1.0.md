@@ -12,10 +12,20 @@ In opposite to previous paragraph we agree that the balance in the game between 
 ***
 
 # Spells
-### Mass Bloodlust
+### Mass Bloodlust (Level 3)
 ![image](https://user-images.githubusercontent.com/19829520/84051266-755d3580-a9e1-11ea-9a68-08706569cde7.png)
 
-Adds +3 to the creatures’ Attack skill. Combat spell, costs 10 spell points and affects all allies for one round per level.
+Adds +3 to the creature's Attack skill. Combat spell, costs 10 spell points and affects all allies for one round per spellpower.
+
+### Mass Stoneskin (Level 3)
+![image](https://user-images.githubusercontent.com/19829520/84054177-93c53000-a9e5-11ea-8958-076714eda1a3.png)
+
+Adds +3 to the creature’s Defense Skill. Combat spell, costs 10 spell points and affects all allies for one round per spellpower.
+
+### Mass Dragon Slayer (Level 4)
+![image](https://user-images.githubusercontent.com/19829520/84053934-34672000-a9e5-11ea-930d-e9a34bbaf611.png)
+
+Creature gains +5 to Attack skill against Dragons. Combat spell, costs 20 spell points and affects all allies for one round per spellpower.
 
 ***
 # Creatures
