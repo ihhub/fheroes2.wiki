@@ -22,6 +22,11 @@ Adds +3 to the creature's Attack skill. Combat spell, costs 10 spell points and 
 
 Adds +3 to the creature’s Defense Skill. Combat spell, costs 10 spell points and affects all allies for one round per spellpower.
 
+### Great Luck (Level 3)
+![image](https://user-images.githubusercontent.com/19829520/84123944-1c3ae380-aa6d-11ea-8b43-cddc814f9cde.png)
+
+Creature gains a Good Luck for next attack or counter-attack. Combat spell, costs 9 spell points and affects one ally.
+
 ### Mass Dragon Slayer (Level 4)
 ![image](https://user-images.githubusercontent.com/19829520/84053934-34672000-a9e5-11ea-930d-e9a34bbaf611.png)
 
