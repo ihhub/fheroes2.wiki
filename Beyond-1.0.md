@@ -27,6 +27,11 @@ Adds +3 to the creature’s Defense Skill. Combat spell, costs 10 spell points a
 
 Creature gains a Good Luck for next attack or counter-attack. Combat spell, costs 9 spell points and affects one ally.
 
+### Elixir of Life (Level 4)
+![image](https://user-images.githubusercontent.com/19829520/84138582-118a4980-aa81-11ea-87a8-13b16ee18c51.png)
+
+Creature gains extra HP based on its Level. Combat spell, costs 12 spell points and affects one ally for one round per spellpower.
+
 ### Mass Dragon Slayer (Level 4)
 ![image](https://user-images.githubusercontent.com/19829520/84053934-34672000-a9e5-11ea-930d-e9a34bbaf611.png)
 
