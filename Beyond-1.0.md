@@ -42,6 +42,11 @@ Creature gains +5 to Attack skill against Dragons. Combat spell, costs 20 spell 
 
 Creature gains the ability of Vampires. Combat spell, costs 25 spell points and affects one ally for one round per spellpower.
 
+### Ball lighting(Level 5)
+![image](https://user-images.githubusercontent.com/19829520/84154074-35f22000-aa99-11ea-9a96-96e0baefeee5.png)
+
+Inflicts 75x Power in damage to a creature. Combat spell, costs 45 spell points and affects one enemy.
+
 ***
 # Creatures
 
