@@ -32,6 +32,11 @@ Creature gains a Good Luck for next attack or counter-attack. Combat spell, cost
 
 Creature gains +5 to Attack skill against Dragons. Combat spell, costs 20 spell points and affects all allies for one round per spellpower.
 
+### Vampirism (Level 5)
+![image](https://user-images.githubusercontent.com/19829520/84135823-059c8880-aa7d-11ea-819a-454a96ee6e16.png)
+
+Creature gains the ability of Vampires. Combat spell, costs 25 spell points and affects one ally for one round per spellpower.
+
 ***
 # Creatures
 
