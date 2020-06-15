@@ -10,7 +10,18 @@ Any modifications in existing balance of the game are strictly prohibited. Monst
 In opposite to previous paragraph we agree that the balance in the game between fractions is noticeable and could be changed by adding **new** monsters / buildings / spells / events.
 
 ***
+# Artifacts
+### Shackles
 
+Decreases your movement over land.
+
+***
+# Buildings
+
+***
+# Creatures
+
+***
 # Spells
 ### Mass Bloodlust (Level 3)
 ![image](https://user-images.githubusercontent.com/19829520/84051266-755d3580-a9e1-11ea-9a68-08706569cde7.png)
@@ -46,9 +57,3 @@ Creature gains the ability of Vampires. Combat spell, costs 25 spell points and 
 ![image](https://user-images.githubusercontent.com/19829520/84154074-35f22000-aa99-11ea-9a96-96e0baefeee5.png)
 
 Inflicts 75x Power in damage to a creature. Combat spell, costs 45 spell points and affects one enemy.
-
-***
-# Creatures
-
-***
-# Buildings
