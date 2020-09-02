@@ -2,10 +2,10 @@
 
 ### Release highlights:
 - Add a new rendering engine in order to fix various issues with graphics such as:
--- missing color cycling
--- incorrect rendering of Air Elementals or Resurrection spell
--- shadow rendering
--- disable button rendering
+- missing color cycling
+- incorrect rendering of Air Elementals or Resurrection spell
+- shadow rendering
+- disable button rendering
 - Overall rendering speed up by 20-30%
 - Add a proper support of configuration file for game's global settings
 - Over 50 bugs fixed since 0.8 release
