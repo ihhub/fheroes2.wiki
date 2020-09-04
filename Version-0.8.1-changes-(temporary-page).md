@@ -1,4 +1,4 @@
-## version 0.8.5 (04 September 2020)
+## version 0.8.1 (04 September 2020)
 
 ### Release highlights:
 - Add a new rendering engine in order to fix various issues with graphics such as: missing color cycling, incorrect rendering of Air Elementals or Resurrection spell, shadow rendering, disable button rendering
