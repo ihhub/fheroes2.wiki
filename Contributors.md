@@ -34,5 +34,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * mgasil
 * ghostBot
 * Moiman
+* Aditya-Srivastav
 
-Special thanks to **Branikolog** for the extensive testing.
+Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
