@@ -1,4 +1,4 @@
-## version 0.8.2 (30 September 2020)
+## version 0.8.2 (02 October 2020)
 
 ### Release highlights:
 
