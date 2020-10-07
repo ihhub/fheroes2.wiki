@@ -39,5 +39,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * undef21
 * monu1315
 * Lumary2
+* xtouqh
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
