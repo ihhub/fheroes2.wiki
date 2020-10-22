@@ -42,5 +42,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * xtouqh
 * eos428
 * emotionalamoeba
+* Oroty
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
