@@ -43,5 +43,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * eos428
 * emotionalamoeba
 * Oroty
+* tau3
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
