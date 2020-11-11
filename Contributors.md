@@ -46,5 +46,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * tau3
 * kaeptnkrunch
 * Mr1BitL8r
+* Killbrum
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
