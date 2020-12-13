@@ -49,5 +49,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * Killbrum
 * vincent-grosbois
 * blichtleAlt
+* bleakley
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
