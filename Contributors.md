@@ -50,5 +50,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * vincent-grosbois
 * blichtleAlt
 * bleakley
+* dimag0g
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
