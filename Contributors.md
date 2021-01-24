@@ -52,5 +52,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * bleakley
 * dimag0g
 * Northfear
+* kant2002
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
