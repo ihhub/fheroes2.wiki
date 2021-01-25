@@ -53,5 +53,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * dimag0g
 * Northfear
 * kant2002
+* grasshopper-newt
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
