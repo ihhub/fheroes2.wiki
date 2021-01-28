@@ -47,7 +47,7 @@ struct Phone
 
 ### auto
 
-Usage of `auto` word is recommended to be avoided because it could lead to implicit memory copies of objects and degrades code readability. `auto` could be used in cases of iterator replacements or in individual cases of range loops.
+`auto` word could be used with extreme caution because an invalid utilization of it could lead to implicit memory copies of objects and degrades code readability. `auto` could be used in cases of iterator replacements or in individual cases of range loops.
 ```cpp
 struct MonsterInfo
 {
@@ -93,3 +93,7 @@ for ( const uint8_t pixel : pixels ) {
 ### tuple
 
 `std::tuple` is **not** recommended to be used. Please create a custom structures with readable member names.
+
+### const
+- every method which does not modify members must be qualified as `const`
+- every variable which is not modified in the code must be set as `const`
