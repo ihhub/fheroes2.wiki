@@ -1,9 +1,16 @@
 ## version 0.9.0 (04 February 2021)
 
 ### Release highlights:
+- Greatly improve AI logic for kingdom management and battles
+- Fix many drawings and logic issues for battles
+- Add touchpad support
+- Speed up drawings for World Map by 10%
+- Add highlighted area for mass spells in battles
+- Add extra army split logic
 - Over _**100**_ bugs fixed since 0.8.4 release
 
 ### Full changelog:
+- make AI to buy magic books in castles
 - fix infinite AI turns
 - optimize AI hero movements
 - do not visit useless objects by AI heroes
