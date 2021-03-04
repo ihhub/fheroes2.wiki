@@ -60,5 +60,6 @@ All contributions are very welcomed and every contributor must be awarded by put
 * wch510719826
 * Sergeenko
 * JeKkich
+* Biswa96
 
 Special thanks to **Branikolog** and **LeHerosInconnu** for the extensive testing.
