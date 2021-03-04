@@ -7,6 +7,7 @@
 - Speed up drawings for World Map by 5% and reduce memory usage by 10%
 - Add Fast Battle option
 - Improve AI and battle logic
+- Add Window resizing on SDL 2
 - Over _**50**_ bugs fixed since 0.9.0 release
 
 ### Full changelog:
