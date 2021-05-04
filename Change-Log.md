@@ -1,7 +1,7 @@
 ## version 0.9.3 (04 May 2021)
 
 ### Release highlights:
-- Add support for all official languages, including French, Polish, German
+- Add support for all official languages, including French, Polish, German and Russian
 - Add exchange buttons in hero meeting dialog
 - Extend Sucession Wars campaign support
 - Fix many places with hero drawings on World map
