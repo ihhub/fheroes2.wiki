@@ -21,7 +21,7 @@
 - add initial support for Campaign Awards
 - allow switching heroes in hero dialog if it was opened from meeting dialog
 - fix issues with battles logs and sounds while Dwarves resist spell
-- fix inability ot Teleport monster in battle for certain cases
+- fix inability to Teleport monster in battle for certain cases
 - add missing "Not enough gold (xxxx)" text in joining window with Diplomacy
 - do not generate Puzzle image on map loading
 - do not take Mage Guild level into account when calculating count of archers in castle towers
