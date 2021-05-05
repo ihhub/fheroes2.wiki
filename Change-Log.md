@@ -3,7 +3,7 @@
 ### Release highlights:
 - Add support for all official languages, including French, Polish, German and Russian
 - Add exchange buttons in hero meeting dialog
-- Extend Succession Wars campaign support
+- Extend The Succession Wars campaign support
 - Fix many places with hero drawings on World map
 - Fix multiple places with logic in battle
 - Over _**80**_ bugs fixed since 0.9.2 release
