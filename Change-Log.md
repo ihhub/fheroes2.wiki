@@ -1,9 +1,22 @@
-## version 0.9.4 (???)
+## version 0.9.4 (04 June 2021)
 
 ### Release highlights:
-???
+- Add The Price of Loyalty campaigns support and polish The Succession Wars campaigns
+- Add extended number of days shown on cursors and 2-hex movement shadow for 2-hex monsters
+- Add ability to view Hero Screen during battle
+- Add an installer for Windows
+- Fix many issues with object interaction logic on World Map and AI behavior
+- Improved rendering performance up to 30%
+- Over _**100**_ bugs fixed since 0.9.3 release
 
 ### Full changelog:
+- add Windows executable installers
+- use user profile directories to store files to allow multi-user access to the game
+- fix incorrect text splitting in some rare cases
+- fix crash in Roland campaign, scenario 10
+- add missing popup dialogs for system options and buttons
+- fix inaccurate object sorting by distance
+- fix multiple issues with AI and spell logic using distance evaluation
 - read campaign files in non-case sensitive manner
 - make fog uncovering task for AI more efficient
 - fix AI obsession over Observation Towers
