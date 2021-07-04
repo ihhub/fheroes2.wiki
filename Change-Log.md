@@ -1,10 +1,11 @@
 ## version 0.9.5 (04 July 2021)
 
 ### Release highlights:
-- Add Monster Description for every creature in the game with a special abilities
+- Add Monster Description for every creature with special abilitiess
 - Fix passability rules for all objects on World Map
 - Greatly improve AI behavior on World Map: object interaction, task planning and object value calculations
 - Fix multiple logical cases occured on World Map with object interaction
+- Add continuous scrolling of scrollbars
 - Over _**70**_ bugs fixed since 0.9.4 release
 
 ### Full changelog:
