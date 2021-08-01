@@ -97,3 +97,7 @@ for ( const uint8_t pixel : pixels ) {
 ### const
 - every method which does not modify members must be qualified as `const`
 - every variable which is not modified in the code must be set as `const`
+
+### Default argument values
+
+Try to avoid default argument values in functions and methods as it might be difficult to maintain the code in the future.
