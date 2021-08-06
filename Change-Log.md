@@ -5,7 +5,7 @@
 - Add Nintendo Switch support
 - Add UI option to change game language dynamically as well as game resolution
 - Add cursor shadow display for attacking 2-hex monsters
-- Over _**60**_ bugs fixed since 0.9.4 release
+- Over _**60**_ bugs fixed since 0.9.5 release
 
 ### Full changelog:
 - update status window if troops has fallen overboard
