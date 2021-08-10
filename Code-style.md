@@ -1,4 +1,4 @@
-Each pull request goes through code style formatting check (**Static Analysis** job in [GitHub Actions](https://github.com/ihhub/fheroes2/actions?query=workflow%3A%22Code+style+check%22)) to make sure that suggested code is up to our coding standards. In any case we don't strictly enforce to follow coding rules in some situations :)
+Each pull request goes through code style formatting check (**Code style check** job in [GitHub Actions](https://github.com/ihhub/fheroes2/actions?query=workflow%3A%22Code+style+check%22)) to make sure that suggested code is up to our coding standards. In any case we don't strictly enforce to follow coding rules in some situations :)
 
 We use [Clang format](http://releases.llvm.org/3.9.0/tools/clang/docs/ClangFormatStyleOptions.html) coding style. Please refer to [clang-format file](https://github.com/ihhub/fheroes2/blob/master/.clang-format) for more information.
 
