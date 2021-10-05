@@ -6,6 +6,7 @@
 - Add The Succession Wars and The Price of Loyalty icons in the list of available maps
 - Add cell highlighting for monsters with double-cell melee attack
 - Improve AI interaction with Stone Liths, Pyramids and other heroes and castles
+- Add a script to extract original game resources on Windows
 - Over _**60**_ bugs fixed since 0.9.7 release
 
 ### Full changelog:
