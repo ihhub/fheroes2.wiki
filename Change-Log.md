@@ -9,6 +9,7 @@
 - Over _**60**_ bugs fixed since 0.9.7 release
 
 ### Full changelog:
+- fix a case when a hero loses his artifacts after retreat in multiplayer mode
 - fix monster position on World Map
 - correct resource position in castle window
 - new week status is not changed while reloading the same save file
