@@ -1,5 +1,12 @@
 ## version 0.9.8 (05 October 2021)
+
 ### Release highlights:
+- Fix many corner cases with object passabilities on World Map
+- Fix Interface border rendering and World Map rendering for non-default resolutions
+- Add The Succession Wars and The Price of Loyalty icons in the list of available maps
+- Add cell highlighting for monsters with double-cell melee attack
+- Improve AI interaction with Stone Liths, Pyramids and other heroes and castles
+- Over _**60**_ bugs fixed since 0.9.7 release
 
 ### Full changelog:
 - fix monster position on World Map
