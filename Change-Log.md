@@ -205,7 +205,7 @@
 - show Dwarf's resistance message in the log only after spell completion
 - correct campaign bonuses' names
 - fix case when boat could be positioned over another boat over whirlpool
-- fix case of triggerring Genie's special ability for a stack of 1 monster
+- fix case of triggering Genie's special ability for a stack of 1 monster
 - fix the Price of Loyalty campaign missing rendering
 
 ## version 0.9.4 (04 June 2021)
@@ -434,7 +434,7 @@
 - allow to use mouse wheel anywhere for split troop dialog
 - fix logic of placing monsters for a New Month
 - fix Kingdom Overview selection drawings
-- dix boat drawing issues
+- fix boat drawing issues
 - do not hide mouse cursor if the Skill Info dialog called from the Level Up dialog contains OK button
 - fix incorrect drawings for battle OKAY button
 - fix rendering of the Castle Captain's spell points bar
@@ -464,7 +464,7 @@
 - do not open the hero screen in readonly mode if it was opened from the meeting screen, just disable the DISMISS button instead
 - do not show external music option with an absent folder
 - wait for user input at the end of winning video
-- fix double exit dialog appearence
+- fix double exit dialog appearance
 - fix missing cursor in Army Bar for SDL 1
 - ranged AI troops should move when blocked by a strong unit
 - if the unit attacks twice, apply the second attack to the same cell as the first attack
@@ -502,7 +502,7 @@
 - fix incorrect names of Ballista and Turret during battle
 - add missing shadow for arrow cursor on SDL2
 - fix ACCEPT button font for Good Interface
-- fix AI wide units pathfding and moat logic
+- fix AI wide units pathfinding and moat logic
 - allow to modify a hero during level up
 - fix summon boat logic
 - fix monster movement nearby moat
@@ -524,7 +524,7 @@
 - fix autosave option logic
 - fix overlapped battleground objects
 - remember scenario difficulty while restarting or choosing a new scenario
-- fix multiple game frezes with MIDI music playback
+- fix multiple game freezes with MIDI music playback
 - add resizable window support on SDL2
 - make deterministic bonus for hero level-up
 - fix wrong controller pointer speed option name and touch coordinates translation
@@ -598,7 +598,7 @@
 - display troop counter only for static animations
 - show pointer cursor most of the time during combat
 - fix castle's object positions
-- display correct text when righ-clicking on map tile
+- display correct text when right-clicking on map tile
 - fix path selection for AI hero in patrol
 - fix town portal buttons in Good interface
 - add new standard window with shadow
@@ -639,7 +639,7 @@
 - add initial Nintendo Switch support
 - fix Battle Only mode UI
 - fix logic in mouse button press
-- make interface itemsbar adjustment while fixing some split logics
+- make interface itemsbar adjustment while fixing some split logic
 - add FPS display support
 - fix clickable area for Heroes and Castles in their lists
 - differentiate save files based on game type
@@ -702,7 +702,7 @@
 - fix rendering and mouse behavior for SDL2
 - fix elements layout for surrendering dialog
 - fix shadow under battle summary dialog
-- fix surrending cost calculation
+- fix surrendering cost calculation
 - fix Wagon sounds
 - fix castle and hero interaction with mouse in Kingdom Overview
 - play sound only after a battle with a monster to grab an artifact
@@ -741,7 +741,7 @@
 - assemble Battle Garb of Anduran artifact for hero meeting
 - place a hero into castle at the start of game
 - change map size popup window text
-- fix primary skill frame color in hero meering dialog
+- fix primary skill frame color in hero meeting dialog
 - add a title for joining army dialog
 - fix battle false hex shadow
 - fix drawings for meeting hero dialog
@@ -759,7 +759,7 @@
 ## version 0.8.3 (04 November 2020)
 
 ### Release highlights:
-- Improve AI logic in castle building scheme, hero and monster recruitement, path calculation and battle strategies
+- Improve AI logic in castle building scheme, hero and monster recruitment, path calculation and battle strategies
 - Speed up World map rendering by more than 20%
 - Fix castle screen drawings, War Troll's stone and Cavalry sprite rendering
 - Speed up video loading and add missing videos for end of scenario
@@ -886,7 +886,7 @@
 - do not show journal scrollbar when it's not open
 - fix second attack for blinded creatures
 - fix typo in description of "Knowledge" skill at hero screen
-- replace the original project AI with an enhanced verion of AI (making it not that stupid)
+- replace the original project AI with an enhanced version of AI (making it not that stupid)
 - save neutral army monsters after battle
 - always reduce moral for visited Graveyard and Ship Wreck
 - allow heroes to move last step with remaining move points
@@ -922,7 +922,7 @@
 - add a popup window for clicking on Income in castle construction screen
 - remember move points of surrendered/retreated hero
 - fix bottom-to-top scrolling issue by keyboard key
-- reset dimissed hero's army
+- reset dismissed hero's army
 - focus on a new hired hero in a castle
 - check magic resistance against Chain Lighting spell
 - fix multiple UI issues in Hero's Screen
@@ -954,14 +954,14 @@
 - fix missing resolutions and black screen for SDL 1
 - add a dot at the end of multiple messages
 - fix few Phoenix frames
-- make scroolbar more user friendly in battle log
+- make scrollbar more user friendly in battle log
 - fix game info buttons
 - disable Next Hero button if none of heroes can move
 - fix multiplayer player count window position
 - fix graphical issues in big text font
 - fix creature animation going out of window
 - fix few scenario infor window UI issues
-- optimise video playback
+- optimize video playback
 - fix map size button state selection
 - fix New Game window UI elements
 - fix a crash while downgrading resolution in 8-bit mode
