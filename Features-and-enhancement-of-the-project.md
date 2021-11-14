@@ -31,3 +31,23 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/spell_10.png)
 
 ***
+### Recruit troops in well.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/well_r10.png)
+
+***
+### Spell duration in creature info window during battle.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/spell_11.png)
+
+***
+### Spell description in creature info window during battle.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/spell_12.png)
+
+***
+### New button to check hero stats in multiple game dialogs.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/hero_i10.png)
+
+***
