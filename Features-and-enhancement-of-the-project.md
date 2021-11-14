@@ -21,3 +21,8 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/restar11.png)
 
 ***
+### Fast split army with right click, new buttons or Ctrl/Alt/Shift keys.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/fast_s10.png)
+
+***
