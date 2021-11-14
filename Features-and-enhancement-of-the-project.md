@@ -26,3 +26,8 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/fast_s10.png)
 
 ***
+### Mass spell casting area.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/spell_10.png)
+
+***
