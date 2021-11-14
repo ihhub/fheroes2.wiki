@@ -51,3 +51,8 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/hero_i10.png)
 
 ***
+### Creature's movement area is divided into separate hexes.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/cell_m10.png)
+
+***
