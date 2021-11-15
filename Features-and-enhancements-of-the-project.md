@@ -1,7 +1,7 @@
 ## Changes over the original game and new features implemented in fheroes2 project.
 
 ***
-### All creatures have their special characteristics shown in creature info window.
+### Special characteristics of all creatures in creature info window.
 
 ![](https://i.servimg.com/u/f85/20/25/62/08/creatu10.png)
 
@@ -51,7 +51,7 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/spell_12.png)
 
 ***
-### New button to check hero stats in multiple game dialogs.
+### New button to check hero info in multiple game dialogs.
 
 ![](https://i85.servimg.com/u/f85/20/25/62/08/hero_i10.png)
 
