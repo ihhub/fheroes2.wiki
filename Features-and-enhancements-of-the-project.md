@@ -76,3 +76,8 @@
 ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_15.gif)
 
 ***
+### Creature upgrade selection buttons.
+
+![Upgrade selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_16.gif)
+
+***
