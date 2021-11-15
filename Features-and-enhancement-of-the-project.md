@@ -61,4 +61,8 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_11.gif)
 
 ***
+### Larger creature counters.
 
+![](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_14.gif)
+
+***
