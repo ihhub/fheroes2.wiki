@@ -63,6 +63,11 @@
 ***
 ### Larger creature counters.
 
-![](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_14.gif)
+![Larger counters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_14.gif)
+
+***
+### Liches shooting area highlight.
+
+![Shooting Liches](https://i85.servimg.com/u/f85/20/25/62/08/lich_s11.png)
 
 ***
