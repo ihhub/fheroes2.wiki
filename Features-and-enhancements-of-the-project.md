@@ -31,16 +31,6 @@
 ![Fast split buttons](https://i85.servimg.com/u/f85/20/25/62/08/fast_s10.png)
 
 ***
-### Mass spell casting area.
-
-![Spell area](https://i85.servimg.com/u/f85/20/25/62/08/spell_10.png)
-
-***
-### Recruit troops in well.
-
-![Well recruit](https://i85.servimg.com/u/f85/20/25/62/08/well_r10.png)
-
-***
 ### Spell duration in creature info window during battle.
 
 ![Spell duration counter](https://i85.servimg.com/u/f85/20/25/62/08/spell_11.png)
@@ -51,19 +41,24 @@
 ![Spell description](https://i85.servimg.com/u/f85/20/25/62/08/spell_12.png)
 
 ***
-### New button to check hero info in multiple game dialogs.
-
-![Hero Info](https://i85.servimg.com/u/f85/20/25/62/08/hero_i10.png)
-
-***
 ### Creature's movement area is divided into separate hexes.
 
 ![Movement hexes](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_11.gif)
 
 ***
+### Recruit troops in well.
+
+![Well recruit](https://i85.servimg.com/u/f85/20/25/62/08/well_r10.png)
+
+***
 ### Larger creature counters.
 
 ![Larger counters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_14.gif)
+
+***
+### Mass spell casting area.
+
+![Spell area](https://i85.servimg.com/u/f85/20/25/62/08/spell_10.png)
 
 ***
 ### Liches shooting area highlight.
@@ -74,6 +69,11 @@
 ### New "Town Portal" spell UI.
 
 ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_15.gif)
+
+***
+### New button to check hero info in multiple game dialogs.
+
+![Hero Info](https://i85.servimg.com/u/f85/20/25/62/08/hero_i10.png)
 
 ***
 ### Creature upgrade selection buttons.
