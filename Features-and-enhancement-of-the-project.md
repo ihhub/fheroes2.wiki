@@ -13,7 +13,7 @@
 ***
 ### Instant battle option.
 
-![](https://i85.servimg.com/u/f85/20/25/62/08/instan11.png)
+![](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_12.gif)
 
 ***
 ### Restart battle in manual mode.
