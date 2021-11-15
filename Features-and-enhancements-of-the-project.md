@@ -86,3 +86,8 @@
 ![Cursor counters](https://i85.servimg.com/u/f85/20/25/62/08/7_day_10.png)
 
 ***
+### Visited status for multiple objects on an adventure map.
+
+![Visited objects](https://i85.servimg.com/u/f85/20/25/62/08/visite10.png)
+
+***
