@@ -1,7 +1,7 @@
 ## Changes over the original game and new features implemented in fheroes2 project.
 
 ***
-### Special characteristics of all creatures in creature info window.
+### Special characteristics for each creature in creature info window.
 
 ![](https://i.servimg.com/u/f85/20/25/62/08/creatu10.png)
 
