@@ -21,7 +21,12 @@
 ![](https://i85.servimg.com/u/f85/20/25/62/08/restar11.png)
 
 ***
-### Fast split army with right click, new buttons or Ctrl/Alt/Shift keys.
+### Ctrl/Alt/Shift keys for army rearrangement.
+
+![](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_13.gif)
+
+***
+### Buttons for splitting into several equal stacks.
 
 ![](https://i85.servimg.com/u/f85/20/25/62/08/fast_s10.png)
 
