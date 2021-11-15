@@ -81,3 +81,8 @@
 ![Upgrade selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_16.gif)
 
 ***
+### Extended day counters for cursors.
+
+![Cursor counters](https://i85.servimg.com/u/f85/20/25/62/08/7_day_10.png)
+
+***
