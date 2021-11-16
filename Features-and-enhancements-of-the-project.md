@@ -68,7 +68,7 @@
 ***
 ### New "Town Portal" spell UI.
 
-![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_15.gif)
+![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_19.gif)
 
 ***
 ### New button to check hero info in multiple game dialogs.
