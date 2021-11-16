@@ -91,11 +91,6 @@
 ![Visited objects](https://i85.servimg.com/u/f85/20/25/62/08/visite10.png)
 
 ***
-### Hiring maximum creatures on default.
-
-![Maximum hiring](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_17.gif)
-
-***
 ### Kingdom income window in castle screen.
 
 ![Income window](https://i85.servimg.com/u/f85/20/25/62/08/income10.png)
