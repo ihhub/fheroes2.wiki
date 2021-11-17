@@ -111,3 +111,7 @@
 ![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
 
 ***
+### Removed bridge for Captain's Quarters in Necromancer town
+
+![Necromancer town](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_25.gif)
+***
