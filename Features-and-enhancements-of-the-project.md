@@ -51,6 +51,11 @@
 ![Movement hexes](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_11.gif)
 
 ***
+### Double hex highlight for "big" creatures.
+
+![Hex highlight](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_27.gif)
+
+***
 ### Recruit troops in well.
 
 ![Well recruit](https://i85.servimg.com/u/f85/20/25/62/08/well_r10.png)
