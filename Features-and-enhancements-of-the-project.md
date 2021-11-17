@@ -101,8 +101,13 @@
 ![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_20.gif)
 
 ***
-### Added missing part of a farm.
+### Added missing part of a farm in Knight town.
 
 ![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_23.gif)
+
+***
+### Added missing part of Captain's Quarters in Barbarian town.
+
+![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
 
 ***
