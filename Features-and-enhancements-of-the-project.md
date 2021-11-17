@@ -101,3 +101,8 @@
 ![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_20.gif)
 
 ***
+### Added missing part of a farm.
+
+![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_23.gif)
+
+***
