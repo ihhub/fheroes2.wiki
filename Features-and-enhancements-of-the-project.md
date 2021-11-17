@@ -121,6 +121,11 @@
 ![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
 
 ***
+### Location within OS and map name could be check through save file info.
+
+![Save file info](https://i85.servimg.com/u/f85/20/25/62/08/save_f11.png)
+
+***
 ### Removed bridge for Captain's Quarters in Necromancer town
 
 ![Necromancer town](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_25.gif)
