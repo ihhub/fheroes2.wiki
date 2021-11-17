@@ -11,6 +11,11 @@
 ![Resolution select](https://i85.servimg.com/u/f85/20/25/62/08/resolu10.png)
 
 ***
+### New configuration dialog.
+
+![Settings](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_26.gif)
+
+***
 ### Instant battle option.
 
 ![Instant battle switch](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_12.gif)
