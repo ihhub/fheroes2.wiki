@@ -145,3 +145,8 @@
 
 ![Necromancer town](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_25.gif)
 ***
+### Fixed part of Cavalry sprite being drawn with wrong colors.
+
+![Cavalry fix](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_29.gif)
+
+***
