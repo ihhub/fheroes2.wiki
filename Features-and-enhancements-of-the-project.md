@@ -136,7 +136,7 @@
 ![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
 
 ***
-### Location within OS and map name could be check through save file info.
+### Location within OS and map name could be checked through save file info.
 
 ![Save file info](https://i85.servimg.com/u/f85/20/25/62/08/save_f11.png)
 
