@@ -73,7 +73,7 @@
 ***
 ### New button to check hero info in multiple game dialogs.
 
-![Hero Info](https://i85.servimg.com/u/f85/20/25/62/08/hero_i10.png)
+![Hero Info](https://i85.servimg.com/u/f85/20/25/62/08/hero_i11.png)
 
 ***
 ### Creature upgrade selection buttons.
