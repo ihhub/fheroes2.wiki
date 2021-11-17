@@ -111,6 +111,11 @@
 ![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_23.gif)
 
 ***
+### Icon for original or expansion map types.
+
+![Icon](https://i85.servimg.com/u/f85/20/25/62/08/expans10.png)
+
+***
 ### Added missing part of Captain's Quarters in Barbarian town.
 
 ![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
