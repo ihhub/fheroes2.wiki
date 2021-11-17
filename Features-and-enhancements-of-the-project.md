@@ -96,7 +96,7 @@
 ![Income window](https://i85.servimg.com/u/f85/20/25/62/08/income10.png)
 
 ***
-New mass spells icons, rendered from the original ones.
+### New mass spells icons, rendered from the original ones.
 
 ![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_20.gif)
 
