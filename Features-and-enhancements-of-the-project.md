@@ -150,3 +150,8 @@
 ![Cavalry fix](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_29.gif)
 
 ***
+### Check hero info during battle.
+
+![Hero info window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_30.gif)
+
+***
