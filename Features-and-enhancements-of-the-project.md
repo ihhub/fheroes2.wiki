@@ -101,6 +101,11 @@
 ![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_20.gif)
 
 ***
+### Switch town buttons at construction screen.
+
+![Switch town](https://i85.servimg.com/u/f85/20/25/62/08/switch11.png)
+
+***
 ### Added missing part of a farm in Knight town.
 
 ![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_23.gif)
