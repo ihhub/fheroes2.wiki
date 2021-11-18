@@ -155,3 +155,8 @@
 ![Hero info window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_30.gif)
 
 ***
+### Glowing selected creature or artifact at hero meeting dialog.
+
+![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/22_og10.png) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_32.gif)
+
+***
