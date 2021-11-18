@@ -189,3 +189,9 @@
 
 <sup>[4]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
+### Move army/artifacts buttons. <sup>[5]</sup>
+
+![Move buttons](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_37.gif)
+
+<sup>[5]</sup> In the original game these arrows were just a part of image.
+***
