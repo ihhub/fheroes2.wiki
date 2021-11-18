@@ -96,10 +96,11 @@
 ![Upgrade selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_16.gif)
 
 ***
-### Extended day counters for cursors.
+### Extended day counters for cursors. <sup>[1](#myfootnote1)</sup>
 
 ![Cursor counters](https://i85.servimg.com/u/f85/20/25/62/08/7_day_10.png)
 
+<sup>[1](#myfootnote1)</sup> In the original game counter was limited to 4 days.
 ***
 ### Visited status for multiple objects on an adventure map.
 
@@ -155,13 +156,21 @@
 ![Hero info window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_30.gif)
 
 ***
-### Glowing selected creature or artifact at hero meeting dialog.
+### Glowing selected creature or artifact at hero meeting dialog. <sup>[2](#myfootnote2)</sup>
 
 ![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/22_og10.png) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_32.gif)
 
+<sup>[2](#myfootnote1)</sup> In the original game selected item has white frame, which can hardly be distinguished at higher resolutions.
 ***
 ### Fixed multiple objects rendering in Barbarian city.
 
 ![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_34.gif)
 
 ***
+### Fixed multiple objects rendering in Sorceress city. <sup>[3](#myfootnote3)</sup>
+
+![Sorceress city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_35.gif)
+
+<sup>[3](#myfootnote3)</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
+***
+
