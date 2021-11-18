@@ -162,6 +162,11 @@
 
 <sup>[2]</sup> In the original game selected item has white frame, which can hardly be distinguished at higher resolutions.
 ***
+### After visiting Shrine and Witch Hut info shows which skill or spell a hero can study there.
+
+![Witch Hut](https://i85.servimg.com/u/f85/20/25/62/08/withc_11.png) ![Shrine](https://i85.servimg.com/u/f85/20/25/62/08/shrine13.png)
+
+***
 ### Fixed multiple objects rendering in Barbarian city.
 
 ![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_34.gif)
