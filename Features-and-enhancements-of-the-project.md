@@ -160,3 +160,8 @@
 ![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/22_og10.png) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_32.gif)
 
 ***
+### Fixed multiple objects rendering in Barbarian city.
+
+![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_34.gif)
+
+***
