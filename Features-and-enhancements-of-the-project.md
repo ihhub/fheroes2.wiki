@@ -183,7 +183,7 @@
 ![Army order](https://i85.servimg.com/u/f85/20/25/62/08/army_o10.png)
 
 ***
-### Save file list show date each file was overwrote. <sup>[4]</sup>
+### Save file list shows the date each file has been overwritten. <sup>[4]</sup>
 
 ![Save file list](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_36.gif)
 
