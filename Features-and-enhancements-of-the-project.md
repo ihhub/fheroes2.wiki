@@ -96,11 +96,11 @@
 ![Upgrade selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_16.gif)
 
 ***
-### Extended day counters for cursors. <sup>[1]</sup>
+### Extended day counters for cursors.
 
 ![Cursor counters](https://i85.servimg.com/u/f85/20/25/62/08/7_day_10.png)
 
-<sup>[1]</sup> In the original game counter was limited to 4 days.
+<sup>[*]</sup> In the original game counter was limited to 4 days.
 ***
 ### Visited status for multiple objects on an adventure map.
 
@@ -156,13 +156,13 @@
 ![Hero info window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_30.gif)
 
 ***
-### Glowing selected creature or artifact at hero meeting dialog. <sup>[2]</sup>
+### Glowing selected creature or artifact at hero meeting dialog.
 
 ![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/22_og10.png) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_32.gif)
 
-<sup>[2]</sup> In the original game selected item has white frame, which can hardly be distinguished at higher resolutions.
+<sup>[*]</sup> In the original game selected item has white frame, which can hardly be distinguished, especially at higher resolutions.
 ***
-### After visiting Shrine and Witch Hut info shows which skill or spell a hero can study there.
+### Visited Shrine and Witch Hut info shows which skill or spell a hero can study there.
 
 ![Witch Hut](https://i85.servimg.com/u/f85/20/25/62/08/withc_11.png) ![Shrine](https://i85.servimg.com/u/f85/20/25/62/08/shrine13.png)
 
@@ -172,26 +172,26 @@
 ![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_34.gif)
 
 ***
-### Fixed multiple objects rendering in Sorceress city. <sup>[3]</sup>
+### Fixed multiple objects rendering in Sorceress city.
 
 ![Sorceress city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_35.gif)
 
-<sup>[3]</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
+<sup>[*]</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
 ***
 ### Show army order during battle.
 
 ![Army order](https://i85.servimg.com/u/f85/20/25/62/08/army_o10.png)
 
 ***
-### Save file list shows the date each file has been overwritten. <sup>[4]</sup>
+### Save file list shows the date each file has been overwritten.
 
 ![Save file list](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_36.gif)
 
-<sup>[4]</sup> Fheroes2 also allows to delete files and wheel scroll list.
+<sup>[*]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
-### Move army/artifacts buttons. <sup>[5]</sup>
+### Move army/artifacts buttons.
 
 ![Move buttons](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_37.gif)
 
-<sup>[5]</sup> In the original game these arrows were just a part of image.
+<sup>[*]</sup> In the original game these arrows were just a part of image.
 ***
