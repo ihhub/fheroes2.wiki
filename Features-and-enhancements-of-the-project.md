@@ -173,4 +173,8 @@
 
 <sup>[3](#myfootnote3)</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
 ***
+### Show army order during battle.
 
+![Army order](https://i85.servimg.com/u/f85/20/25/62/08/army_o10.png)
+
+***
