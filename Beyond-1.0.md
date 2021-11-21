@@ -1,5 +1,5 @@
 # Description
-This page is a collection of ideas for a possible expansion / add-on / enhancement of the project. All information is presented in this document is highly subjective and gives no actual input of the future project development.
+This page is a collection of ideas for a possible expansion / add-on / enhancement of the project. All information presented in this document is highly subjective and gives no actual input of the future project development.
 Only features / modifications / changes which are approved by the majority of members of the project **might** be implemented in the project.
 
 # Restrictions
