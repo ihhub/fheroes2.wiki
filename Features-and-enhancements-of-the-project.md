@@ -2,144 +2,144 @@
 This page is a collection of features and enhancement made in **fheroes2** project in comparison with the original Heroes of Might and Magic II game. All information presented in this document is subject to change and does not cover every detail presented in the project.
 
 ***
-### Special characteristics for each creature in creature info window.
+### Special characteristics for each creature in creature info window
 
 ![Special Characteristics](https://i.servimg.com/u/f85/20/25/62/08/creatu10.png)
 
 ***
-### Higher resolution selection.
+### Higher resolution selection
 
 ![Resolution select](https://i85.servimg.com/u/f85/20/25/62/08/resolu10.png)
 
 ***
-### New configuration dialog.
+### New configuration dialog
 
 ![Settings](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_26.gif)
 
 ***
-### Instant battle option.
+### Instant battle option
 
 ![Instant battle switch](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_12.gif)
 
 ***
-### Restart battle in manual mode.
+### Restart battle in manual mode
 
 ![Restart button](https://i85.servimg.com/u/f85/20/25/62/08/restar11.png)
 
 ***
-### Ctrl/Alt/Shift keys for army rearrangement.
+### Ctrl/Alt/Shift keys for army rearrangement
 
 ![Fast rearrangement](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_13.gif)
 
 ***
-### Buttons for splitting into several equal stacks.
+### Buttons for splitting into several equal stacks
 
 ![Fast split buttons](https://i85.servimg.com/u/f85/20/25/62/08/fast_s10.png)
 
 ***
-### Spell duration in creature info window during battle.
+### Spell duration in creature info window during battle
 
 ![Spell duration counter](https://i85.servimg.com/u/f85/20/25/62/08/spell_11.png)
 
 ***
-### Spell description in creature info window during battle.
+### Spell description in creature info window during battle
 
 ![Spell description](https://i85.servimg.com/u/f85/20/25/62/08/spell_12.png)
 
 ***
-### Creature's movement area is divided into separate hexes.
+### Creature's movement area is divided into separate hexes
 
 ![Movement hexes](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_11.gif)
 
 ***
-### Double hex highlight for "big" creatures.
+### Double hex highlight for "big" creatures
 
 ![Hex highlight](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_27.gif)
 
 ***
-### Double hex attack highlight.
+### Double hex attack highlight
 
 ![Breath attack](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_28.gif)
 
 ***
-### Recruit troops in well.
+### Recruit troops in well
 
 ![Well recruit](https://i85.servimg.com/u/f85/20/25/62/08/well_r10.png)
 
 <sup>[*]</sup> In the original game the only way to hire creatures was to click each dwelling in castle screen.
 ***
-### Larger creature counters.
+### Larger creature counters
 
 ![Larger counters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_14.gif)
 
 ***
-### Mass spell casting area.
+### Mass spell casting area
 
 ![Spell area](https://i85.servimg.com/u/f85/20/25/62/08/spell_10.png)
 
 ***
-### Liches shooting area highlight.
+### Liches shooting area highlight
 
 ![Shooting Liches](https://i85.servimg.com/u/f85/20/25/62/08/lich_s11.png)
 
 ***
-### New "Town Portal" spell UI.
+### New "Town Portal" spell UI
 
 ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_22.gif) ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_21.gif)
 
 ***
-### New button to check hero info in multiple game dialogs.
+### New button to check hero info in multiple game dialogs
 
 ![Hero Info](https://i85.servimg.com/u/f85/20/25/62/08/hero_i11.png)
 
 ***
-### Creature upgrade selection buttons.
+### Creature upgrade selection buttons
 
 ![Upgrade selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_16.gif)
 
 ***
-### Extended day counters for cursors.
+### Extended day counters for cursors
 
 ![Cursor counters](https://i85.servimg.com/u/f85/20/25/62/08/7_day_10.png)
 
 <sup>[*]</sup> In the original game counter was limited to 4 days.
 ***
-### Visited status for multiple objects on an adventure map.
+### Visited status for multiple objects on an adventure map
 
 ![Visited objects](https://i85.servimg.com/u/f85/20/25/62/08/visite10.png)
 
 ***
-### Kingdom income window in castle screen.
+### Kingdom income window in castle screen
 
 ![Income window](https://i85.servimg.com/u/f85/20/25/62/08/income10.png)
 
 ***
-### New mass spells icons, rendered from the original ones.
+### New mass spells icons, rendered from the original ones
 
 ![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_20.gif)
 
 ***
-### Switch town buttons at construction screen.
+### Switch town buttons at construction screen
 
 ![Switch town](https://i85.servimg.com/u/f85/20/25/62/08/switch11.png)
 
 ***
-### Added missing part of a farm in Knight town.
+### Added missing part of a farm in Knight town
 
 ![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_23.gif)
 
 ***
-### Icon for original or expansion map types.
+### Icon for original or expansion map types
 
 ![Icon](https://i85.servimg.com/u/f85/20/25/62/08/expans10.png)
 
 ***
-### Added missing part of Captain's Quarters in Barbarian town.
+### Added missing part of Captain's Quarters in Barbarian town
 
 ![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
 
 ***
-### Location within OS and map name could be checked through save file info.
+### Location within OS and map name could be checked through save file info
 
 ![Save file info](https://i85.servimg.com/u/f85/20/25/62/08/save_f11.png)
 
@@ -148,50 +148,50 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 ![Necromancer town](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_25.gif)
 ***
-### Fixed part of Cavalry sprite being rendered with wrong colors.
+### Fixed part of Cavalry sprite being rendered with wrong colors
 
 ![Cavalry fix](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_29.gif)
 
 ***
-### Check hero info during battle.
+### Check hero info during battle
 
 ![Hero info window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_30.gif)
 
 ***
-### Glowing frame for selected creature or artifact at hero meeting dialog.
+### Glowing frame for selected creature or artifact at hero meeting dialog
 
 ![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/22_og10.png) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_32.gif)
 
 <sup>[*]</sup> In the original game selected item has white frame, which can hardly be distinguished, especially at higher resolutions.
 ***
-### Visited Shrine and Witch Hut info shows which skill or spell a hero can study there.
+### Visited Shrine and Witch Hut info shows which skill or spell a hero can study there
 
 ![Witch Hut](https://i85.servimg.com/u/f85/20/25/62/08/withc_11.png) ![Shrine](https://i85.servimg.com/u/f85/20/25/62/08/shrine13.png)
 
 ***
-### Fixed multiple objects rendering in Barbarian city.
+### Fixed multiple objects rendering in Barbarian city
 
 ![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_34.gif)
 
 ***
-### Fixed multiple objects rendering in Sorceress city.
+### Fixed multiple objects rendering in Sorceress city
 
 ![Sorceress city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_35.gif)
 
 <sup>[*]</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
 ***
-### Show army order during battle.
+### Show army order during battle
 
 ![Army order](https://i85.servimg.com/u/f85/20/25/62/08/army_o10.png)
 
 ***
-### Save file list shows the date each file has been overwritten.
+### Save file list shows the date each file has been overwritten
 
 ![Save file list](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_36.gif)
 
 <sup>[*]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
-### Move army/artifacts buttons.
+### Move army/artifacts buttons
 
 ![Move buttons](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_37.gif)
 
