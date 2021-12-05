@@ -1,3 +1,77 @@
+## version 0.9.10 (05 December 2021)
+
+### Release highlights:
+- Add French, Polish and German language support for any version of the game
+- Improve AI logic handling spells in the battle and its inability to land on a beach
+- Fix the logic related to pathfinding and calculation of terrain penalty for heroes on map
+- Update Norwegian translation, add Italian translation and update translations for missing texts in the game
+- Fix multiple rendering issues with shadows for buttons, battle grid and various text positioning in many dialogs
+- Add V-sync option for SDL2 builds to avoid flickering issue present for some players
+- Over _**60**_ bugs fixed since 0.9.9 release
+
+### Full changelog:
+- update background music on the fly while changing it within settings
+- fix horizontal position of town name and town icon in town construction dialog
+- improve marketplace gift button placement
+- fix vertical text position in skill icon
+- fix Summon Boat logic
+- add video playback in the Price of Loyalty campaign selection window
+- play sound for visiting Observation Tower
+- fix vertical position of building construction name
+- add missing button shadows in dialogs
+- add popup window to OK button in game settings
+- play campaign music in campaign scenario selection screen
+- fix Enter button pressed state being passed from gift dialog
+- show credits at the end of campaign
+- fix passability for Dimension Door spell
+- add V-Sync option for SDL2
+- update troops split logic change
+- properly draw battle grid
+- use the OK button instead of YES button for the Tavern window
+- add Champion image for Stables object
+- play sounds from closest surrounding objects first
+- make consistent campaign info dialog
+- add default castle's name if none is specified by editor
+- show heroes on mini map
+- update Norwegian translation
+- show available creature count for the Price of Loyalty monster objects
+- fix Witch's Hut name
+- add Italian translation
+- properly handle the day-week-month routine
+- add titles for most of dialogs from map's objects
+- always mark Artesian Spring as visited, even if the hero was not able to drink from it
+- fix movement penalty calculation algorithm
+- implement last move logic for hero movement on the map
+- update hero movement points UI upon visiting multiple objects on the map
+- fix rendering for difficulty text in scenario info dialog
+- fix AI obsession with whirlpools and being always in sea
+- load palette from AGG file
+- fix monster recruit window position for multiple places
+- fix logic for Slow and Haste spell AI usage during battle
+- add random sign messages
+- fix maximum music and sound volume
+- use correct message in marketplace for first exchange when not enough resources
+- speed up for multiple image readings and for unit rendering during battle
+- allow to change Battle Speed using mouse wheel
+- update UI elements in Well's dialog
+- if a hero on the map has the custom empty army (OG editor bug/feature), give him a minimum army (one unit of level 1)
+- add translations for Battle Only mode texts
+- set correct starting army in Archibald 7 scenario
+- fix cases when AI creature doesn't move during battle
+- fix sound effects when receiving artifacts from world map
+- add hotkey to Okay button in Campaign select window
+- fix results on instant battle when Resurrect spell was being used
+- fix cases when opposing heroes still exist on the map after defeat
+- improve AI usage of Disrupting Ray spell during battle
+- add runtime language generation
+- fix terrain music being played during battle 
+- fix water object passabilities
+- allow to use mouse wheel to change system options
+- set correct building requirements for Upgraded Jousting Arena and Upgraded Cathedral
+- update messages during battle
+- shorten artifacts names to be fit for campaign UI
+- always highlight the cell under the cursor in combat if the Shadow Cursor is enabled, even if this cell is not reachable by the current unit
+
 ## version 0.9.9 (05 November 2021)
 
 ### Release highlights:
