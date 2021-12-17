@@ -201,3 +201,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 ![Book Shadow](https://i85.servimg.com/u/f85/20/25/62/08/book_s11.png)
 ***
+### All images of mage guilds are centered in guild spell window
+
+![Sorceress guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_38.gif) ![Knight guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_39.gif)
+
+***
