@@ -197,3 +197,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 <sup>[*]</sup> In the original game these arrows were just a part of image.
 ***
+### Added shadow for a spell book at adventure map and battle screens
+
+![Book Shadow](https://i85.servimg.com/u/f85/20/25/62/08/book_s11.png)
+***
