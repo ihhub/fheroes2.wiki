@@ -1,3 +1,15 @@
+## version 0.9.11 (23 December 2021)
+
+### Release highlights:
+- Add Russian language support for any version of the game and generate proper letters for French language
+- Add additional spell info for spells owned by a hero
+- Add a popup dialog for map information
+- Fix AI behaviour during castle defence and update logic with road and its movement score
+- Fix UI elements rendering and few crashes related to them
+- Over _**20**_ bugs fixed since 0.9.10 release
+
+### Full changelog:
+
 ## version 0.9.10 (05 December 2021)
 
 ### Release highlights:
