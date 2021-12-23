@@ -9,6 +9,28 @@
 - Over _**20**_ bugs fixed since 0.9.10 release
 
 ### Full changelog:
+- add popup dialog for map information
+- fix hero's path not being updated properly after new monster month event
+- show available game languages in vertical order rather than horizonal
+- fix handling of national symbols in the paths to music files on Windows
+- improve AI behavior during castle defence
+- fix pressed buttons' background
+- fix incorrect output on console window for Windows users with non-English system language
+- add support of Russian language by default
+- update Polish translation
+- generate correct letters for French language
+- update Settings description to cover all actions
+- fix heroes meeting swap arrows
+- update PS Vita controls
+- fix crash for some systems after changing game resolution
+- add hotkey for settings in Main Menu
+- do not reset the hero's path in Sleeper mode, reset the Sleeper mode only with the beginning of the hero's movement
+- fix River being considered as a Road
+- allow to select player class using mouse wheel
+- add additional spell info for spells owned by a hero
+- fix button rendering artifacts after changing resolution
+- fix crash on Windows for some Archibald scenarios
+- always mark the entrance to the castle/town as a road, do not automatically mark the tile south of the entrance as a road
 
 ## version 0.9.10 (05 December 2021)
 
