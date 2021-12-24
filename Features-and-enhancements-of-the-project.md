@@ -206,3 +206,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ![Sorceress guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_38.gif) ![Knight guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_39.gif)
 
 ***
+### Extended spell info in hero spell book
+
+![Spell Info](https://i85.servimg.com/u/f85/20/25/62/08/spell_14.png)
+
+***
