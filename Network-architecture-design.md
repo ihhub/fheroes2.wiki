@@ -105,7 +105,7 @@ namespace fheroes2
     };
 }
 ```
-- connection manager is responsible for all connections. This primary goal to accept conenction, handle messages and close connections when necessary. A pseudo code for the manager looks like:
+- connection manager is responsible for all connections. This primary goal to accept conenction, handle messages and close connections when necessary. This is the only code dependent on network library. A pseudo code for the manager looks like:
 ```cpp
 namespace fheroes2
 {
