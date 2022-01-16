@@ -19,6 +19,14 @@ namespace fheroes2
     class NetworkMessage
     {
     public:
+        // These values are fixed for every message for networking.
+        // They are used for network connection manager while reading data to decide where the message ends.
+        enum
+        {
+            HEADER_SIZE = 3,
+            MESSAGE_SIZE = 4
+        };
+
         NetworkMessage( Data ); // ideally std::vector<uint8_t>
 
 
@@ -68,7 +76,7 @@ Once the host receives the first handshake message it generates private and publ
 ```cpp
 namespace fheroes2
 {
-    class NetworkEncryption
+    class NetworkEncryptionManager
     {
     public:
         PublicKey addClient( ClientInfo );
@@ -80,6 +88,61 @@ namespace fheroes2
         bool decrypt( ServerInfo ); // server corresponds to client or host
 
         void removeConnection( ServerInfo );
+    };
+}
+```
+- connection manager is responsible for all connections. This primary goal to accept conenction, handle messages and close connections when necessary. A pseudo code for the manager looks like:
+```cpp
+namespace fheroes2
+{
+    class ConnectionManager
+    {
+    public:
+        void setHost(); // by default every application is a client which doesn't accept any incoming connections.
+
+        bool connect( ServerInfo ); // establish connection to a host
+
+        void closeConnection( ServerInfo ); // explicit call in case the player closes an ongoing game
+
+        bool sendMessage( Message, ServerInfo );
+
+    private:
+        void listenToIncomingConnections(); // a separate thread to listen to all incoming connections
+
+        void processMessages(); // a separate thread to read connections from all established connections
+    };
+}
+```
+
+The above class is not responsible for processing incoming connections. The only thing what it does is that it verifies message header (which is `fh2) and size of the message. Once all required data is read it generates NetworkMessage which is later processed by NetworkMessageHandler.
+- to process all incoming and outgoing messages a special message handler must exist. This is a pseudo code for this class:
+```cpp
+namespace fheroes2
+{
+    class NetworkMessageHandler
+    {
+    public:
+        void addIncomingMessage( Message &&, ServerInfo ); // this method adds a message into a queue which is processed in a separate thread
+
+        void closeConnection( ServerInfo ); // should be called only by ConnectionManager to clear all remaining data here
+
+        void addHostInfo( ServerInfo ); // used upon connecting to a host
+
+    private:
+        enum State
+        {
+            AWAITING_CLIENT_HANDSHAKE = 0,
+            AWAITING_HOST_HANDSHAKE = 1,
+            AWAITING_CLIENT_PUBLIC_KEY = 2,
+            AWAITING_HOST_PUBLIC_KEY_RESPONSE = 3,
+            READY = 4
+        };
+
+        std::queue<std::pair<ServerInfo>, Message> _messageQueue;
+
+        std::map<ServerInfo, State> _serverInfo;
+
+        NetworkEncryptionManager _encryptionManager;
     };
 }
 ```
