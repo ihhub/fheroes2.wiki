@@ -12,7 +12,7 @@ Integrate a third party library into fheroes2 project responsible for TCP/IP con
 # Stage 2
 Implement basic handshaking between clients and initial messaging system integration.
 
-- as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. It is responsible for adding message header and message size which are not encrypted. The header for each message is `fh2` which is 3 bytes. The size of the message is 4 bytes. The pseudo code is shown below:
+- as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. It is responsible for adding message header, message type and message body size which are not encrypted. The header for each message is `fh2` which is 3 bytes. The message type is 4 bytes. The size of the message body is 4 bytes. The pseudo code is shown below:
 ```cpp
 namespace fheroes2
 {
@@ -29,10 +29,23 @@ namespace fheroes2
 
         NetworkMessage( Data ); // ideally std::vector<uint8_t>
 
+        virtual NetworkMessageType type() const; // returns base network message type
 
         const std::vector<uint8_t> data();
     protected:
         std::vector<uint8_t> _data;
+    };
+}
+```
+
+Enumeration of Network Messaging types is stored in a separate header:
+```cpp
+namespace fheroes2
+{
+    enum NetworkMessageType : uint32_t
+    {
+        HANDSHAKE = 0,
+        ...
     };
 }
 ```
