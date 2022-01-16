@@ -48,7 +48,7 @@ namespace fheroes2
 
         Message createRequestMessage( HostInfo );
 
-        Message createReplyMessage( ClientInfo, clientHandshakeMessage );
+        Message createReplyMessage( ClientInfo, clientHandshakeMessage, NetworkEncryption ); // NetworkEncryption is covered below
 
         ReturnCode verifyRequestMessage() const;
 
@@ -57,7 +57,31 @@ namespace fheroes2
 }
 ```
 
-Handshake messaging works as a filter for invalid and spamming connections. The handshake message must include the following information:
+Handshake messaging works as a filter for invalid and spamming connections. The handshake message from a client must include the following information:
 1. Indicator or magic word of the message. `fheroes2` works fine. (8 bytes)
-2. Version of the game. 1 byte for major version, 1 byte for minor version and 1 byte for intermediate version. For example, 000911 corresponds to 0.9.11 version of the game. (3 bytes)
-3. 
+2. Version of the game. 1 byte for major version, 1 byte for minor version and 1 byte for intermediate version. For example, 0x00090B corresponds to 0.9.11 version of the game. (3 bytes)
+
+Once the host receives the first handshake message it generates private and public keys. The reply message consists of:
+1. Indicator or magic word of the message. `fheroes2` works fine. (8 bytes)
+2. Reply code: 0x0 means that the original message from the client is valid. (1 byte)
+3. Public encryption key from the host. For stage 2 it can be all zeroes (16 bytes)
+
+- encryption setup stage is mandatory for security reasons and to avoid cheating. Encryption is not network library dependent code. A pseudo code for this should look like:
+```cpp
+namespace fheroes2
+{
+    class NetworkEncryption
+    {
+    public:
+        PublicKey addClient( ClientInfo );
+
+        bool addHost( Message );
+
+        bool encrypt();
+
+        bool decrypt( ServerInfo ); // server corresponds to client or host
+
+        void removeConnection( ServerInfo );
+    };
+}
+```
