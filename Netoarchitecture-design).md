@@ -27,6 +27,7 @@ namespace fheroes2
         std::vector<uint8_t> _data;
     };
 }
+```
 
 - handshaking implementation includes a separate class which is responsible for generation of handshake messages and their validation. Handshake messages are used for verification of connecting applications and subsequent establishment of a secured connection between host and client. The handshake message must not be dependent on network library. The pseudo code of the class should look like this:
 ```cpp
