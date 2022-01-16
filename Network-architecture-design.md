@@ -54,9 +54,9 @@ namespace fheroes2
             NOT_A_HOST = 3 // client cannot connect to another application which is not marked as a host
         };
 
-        Message createRequestMessage( HostInfo );
+        Message createRequestMessage( ServerInfo );
 
-        Message createReplyMessage( ClientInfo, clientHandshakeMessage, NetworkEncryption ); // NetworkEncryption is covered below
+        Message createReplyMessage( ServerInfo, clientHandshakeMessage, NetworkEncryption ); // NetworkEncryption is covered below
 
         ReturnCode verifyRequestMessage() const;
 
@@ -79,13 +79,14 @@ namespace fheroes2
     class NetworkEncryptionManager
     {
     public:
-        PublicKey addClient( ClientInfo );
+        PublicKey addClient( ServerInfo );
 
-        bool addHost( Message );
+        // generate a response message using host public key. For simplification it can be encrypted `fheroes2` message.
+        Message createClientResponse( ServerInfo ); 
 
-        bool encrypt();
+        bool encrypt( ServerInfo );
 
-        bool decrypt( ServerInfo ); // server corresponds to client or host
+        bool decrypt( ServerInfo );
 
         void removeConnection( ServerInfo );
     };
