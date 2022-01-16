@@ -146,7 +146,7 @@ namespace fheroes2
         bool sendMessage( Message, ServerInfo );
 
         // subscribe to process certain type of messages. NetworkMessageType can't be HANDSHAKE.
-        void subscribe( NetworkMessageType, CallbackFunction ); 
+        void subscribe( NetworkMessageType, CallbackFunction ); // CallbackFunction can be replaced by a class with a virtual method.
     private:
         enum State
         {
