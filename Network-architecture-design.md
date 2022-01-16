@@ -29,6 +29,8 @@ namespace fheroes2
 }
 ```
 
+All data is stored using big endianess.
+
 - handshaking implementation includes a separate class which is responsible for generation of handshake messages and their validation. Handshake messages are used for verification of connecting applications and subsequent establishment of a secured connection between host and client. The handshake message must not be dependent on network library. The pseudo code of the class should look like this:
 ```cpp
 namespace fheroes2
@@ -55,4 +57,7 @@ namespace fheroes2
 }
 ```
 
-Handshake messaging works as a filter for invalid and spamming connections. 
+Handshake messaging works as a filter for invalid and spamming connections. The handshake message must include the following information:
+1. Indicator or magic word of the message. `fheroes2` works fine. (8 bytes)
+2. Version of the game. 1 byte for major version, 1 byte for minor version and 1 byte for intermediate version. For example, 000911 corresponds to 0.9.11 version of the game. (3 bytes)
+3. 
