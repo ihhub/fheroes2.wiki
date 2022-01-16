@@ -10,7 +10,7 @@ Integrate a third party library into fheroes2 project responsible for TCP/IP con
 **asio** library was chosen for this stage. `network` branch in the main repository was created with automated setup of the library.
 
 # Stage 2
-Implemented basic handshaking between clients and initial messaging system integration.
+Implement basic handshaking between clients and initial messaging system integration.
 
 - as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. It is responsible for adding message header and message size which are not encrypted. The header for each message is `fh2` which is 3 bytes. The size of the message is 4 bytes. The pseudo code is shown below:
 ```cpp
