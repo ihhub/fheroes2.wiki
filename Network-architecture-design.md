@@ -2,14 +2,14 @@
 
 This document contains concepts and ideas of **network support** architecture design for _Free Heroes of Might and Magic II_ project (fheroes2). **fheroes2** is a game engine for turn-based strategy called Heroes of Might and Magic 2. This game genre is based on a fact that only one player can execute an action at the time. In other words, it is not a real time game which requires instant updates of player statuses.
 
-Network support is an important but at the same time complicated part of the project which requires detailed logic explanation. That is why this document exists. The complexity of network implementation leads to dividing it into separate stages.
+Network support is an important but at the same time complex part of the project which requires detailed logic design. That is why this document exists. The complexity of network implementation leads to dividing it into separate stages.
 
 # Stage 1 (completed)
 Integrate a third party library into fheroes2 project responsible for TCP/IP connection between clients (fheroes2 application) and between a client and server (to be developed separately). The library must be OS-independent and lightweight.
 
 **asio** library was chosen for this stage. `network` branch in the main repository was created with automated setup of the library.
 
-# Stage 2
+# Stage 2 (in progress)
 Implement basic handshaking between clients and initial messaging system integration.
 
 - as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. It is responsible for adding message header, message type and message body size which are not encrypted. The header for each message is `fh2` which is 3 bytes. The message type is 4 bytes. The size of the message body is 4 bytes. The pseudo code is shown below:
@@ -164,6 +164,26 @@ namespace fheroes2
         NetworkEncryptionManager _encryptionManager;
 
         void processMessages(); // a separate thread to process incoming messages.
+    };
+}
+```
+
+# Stage 3
+
+Add human-readable text to be send over the network to be used in a chat before starting a map. This stage is important to test capabilities of the previous stages and verify that messaging system is stable and robust. The main idea is based on separate message type which contains the following information:
+1. Language of the text. Please refer to fheroes2::SupportedLanguage enumeration. 4 bytes
+2. The text itself.
+
+A new class is derived from `NetworkMessage`:
+```cpp
+namespace fheroes2
+{
+    class NetworkTextMesssage : public NetworkMessage
+    {
+    public:
+        NetworkTextMesssage( SupportedLanguage, Text );
+
+        virtual NetworkMessageType type() const; // returns a new enumeration type
     };
 }
 ```
