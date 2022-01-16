@@ -144,6 +144,8 @@ namespace fheroes2
         std::map<ServerInfo, State> _serverInfo;
 
         NetworkEncryptionManager _encryptionManager;
+
+        void processMessages(); // a separate thread to process incoming messages.
     };
 }
 ```
