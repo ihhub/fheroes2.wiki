@@ -12,7 +12,7 @@ Integrate a third party library into fheroes2 project responsible for TCP/IP con
 # Stage 2
 Implemented basic handshaking between clients and initial messaging system integration.
 
-- as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. The pseudo code is shown below:
+- as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. It is responsible for adding message header and message size which are not encrypted. The header for each message is `fh2` which is 3 bytes. The size of the message is 4 bytes. The pseudo code is shown below:
 ```cpp
 namespace fheroes2
 {
@@ -57,14 +57,12 @@ namespace fheroes2
 }
 ```
 
-Handshake messaging works as a filter for invalid and spamming connections. The handshake message from a client must include the following information:
-1. Indicator or magic word of the message. `fheroes2` works fine. (8 bytes)
-2. Version of the game. 1 byte for major version, 1 byte for minor version and 1 byte for intermediate version. For example, 0x00090B corresponds to 0.9.11 version of the game. (3 bytes)
+Handshake messaging works as a filter for invalid and spamming connections. Both handshake messages from client and from host are no encrypted. The handshake message from a client must include the following information:
+1. Version of the game. 1 byte for major version, 1 byte for minor version and 1 byte for intermediate version. For example, 0x00090B corresponds to 0.9.11 version of the game. (3 bytes)
 
 Once the host receives the first handshake message it generates private and public keys. The reply message consists of:
-1. Indicator or magic word of the message. `fheroes2` works fine. (8 bytes)
-2. Reply code: 0x0 means that the original message from the client is valid. (1 byte)
-3. Public encryption key from the host. For stage 2 it can be all zeroes (16 bytes)
+1. Reply code: 0x0 means that the original message from the client is valid. (1 byte)
+2. Public encryption key from the host. For stage 2 it can be all zeroes (16 bytes)
 
 - encryption setup stage is mandatory for security reasons and to avoid cheating. Encryption is not network library dependent code. A pseudo code for this should look like:
 ```cpp
