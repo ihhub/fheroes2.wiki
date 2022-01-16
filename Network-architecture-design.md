@@ -105,7 +105,7 @@ namespace fheroes2
 
         void closeConnection( ServerInfo ); // explicit call in case the player closes an ongoing game
 
-        bool sendMessage( Message, ServerInfo );
+        bool sendMessage( Message, ServerInfo ); // this method must be called only from NetworkMessageHandler.
 
     private:
         void listenToIncomingConnections(); // a separate thread to listen to all incoming connections
@@ -116,7 +116,8 @@ namespace fheroes2
 ```
 
 The above class is not responsible for processing incoming connections. The only thing what it does is that it verifies message header (which is `fh2) and size of the message. Once all required data is read it generates NetworkMessage which is later processed by NetworkMessageHandler.
-- to process all incoming and outgoing messages a special message handler must exist. This is a pseudo code for this class:
+
+- to process all incoming messages a dedicated message handler must exist. This is a pseudo code for this class:
 ```cpp
 namespace fheroes2
 {
@@ -129,6 +130,7 @@ namespace fheroes2
 
         void addHostInfo( ServerInfo ); // used upon connecting to a host
 
+        bool sendMessage( Message, ServerInfo );
     private:
         enum State
         {
@@ -149,3 +151,4 @@ namespace fheroes2
     };
 }
 ```
+- 
