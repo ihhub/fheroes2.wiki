@@ -144,6 +144,9 @@ namespace fheroes2
         void addHostInfo( ServerInfo ); // used upon connecting to a host
 
         bool sendMessage( Message, ServerInfo );
+
+        // subscribe to process certain type of messages. NetworkMessageType can't be HANDSHAKE.
+        void subscribe( NetworkMessageType, CallbackFunction ); 
     private:
         enum State
         {
