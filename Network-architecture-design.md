@@ -223,5 +223,5 @@ namespace fheroes2
 }
 ```
 
-Stage 4
+# Stage 4
 Add variable host port instead of using a fixed port to avoid possible clashes with running on user's machine applications.
