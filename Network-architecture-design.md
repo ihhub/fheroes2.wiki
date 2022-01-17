@@ -123,6 +123,10 @@ namespace fheroes2
 
         bool connect( IPAddress, PortId ); // establish a connection to a host
 
+        void closeConnection( ServerInfo );
+
+        void closeAllConnections();
+
         bool sendMessage( Message, ServerInfo ); // this method must be called only from NetworkMessageHandler.
 
     private:
