@@ -32,6 +32,7 @@ namespace fheroes2
         virtual NetworkMessageType type() const; // returns base network message type
 
         const std::vector<uint8_t> data();
+
     protected:
         std::vector<uint8_t> _data;
     };
