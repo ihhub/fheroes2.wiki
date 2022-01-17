@@ -122,9 +122,11 @@ namespace fheroes2
         bool sendMessage( Message, ServerInfo ); // this method must be called only from NetworkMessageHandler.
 
     private:
-        void listenToIncomingConnections(); // a separate thread to listen to all incoming connections
+        // A callback function to accept or decline an incoming connection from a client.
+        void acceptIncomingConnection();
 
-        void processMessages(); // a separate thread to read connections from all established connections
+        // A callback function to read incoming data and then generate NetworkMessage object being passed to NetworkMessageHandler.
+        void processIncomingData();
     };
 }
 ```
