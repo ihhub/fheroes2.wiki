@@ -117,7 +117,7 @@ namespace fheroes2
         // This method enables listening and accepting incoming connections if enableHost is True.
         void setHost( const bool enableHost );
 
-        bool connect( ServerInfo ); // establish connection to a host
+        bool connect( IPAddress, PortId ); // establish a connection to a host
 
         bool sendMessage( Message, ServerInfo ); // this method must be called only from NetworkMessageHandler.
 
