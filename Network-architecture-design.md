@@ -166,7 +166,9 @@ namespace fheroes2
 
         NetworkEncryptionManager _encryptionManager;
 
-        void processMessages(); // a separate thread to process incoming messages.
+        // This method should be run in a separate thread to do not block incoming data reading but for simplification
+        // for this stage it will be called within addIncomingMessage method.
+        void processMessages();
     };
 }
 ```
