@@ -112,11 +112,11 @@ namespace fheroes2
     class ConnectionManager
     {
     public:
-        void setHost(); // by default every application is a client which doesn't accept any incoming connections.
+        // By default every application is a client which doesn't accept any incoming connections.
+        // This method enables listening and accepting incoming connections if enableHost is True.
+        void setHost( const bool enableHost );
 
         bool connect( ServerInfo ); // establish connection to a host
-
-        void closeConnection( ServerInfo ); // explicit call in case the player closes an ongoing game
 
         bool sendMessage( Message, ServerInfo ); // this method must be called only from NetworkMessageHandler.
 
