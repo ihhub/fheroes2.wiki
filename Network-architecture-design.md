@@ -2,7 +2,12 @@
 
 This document contains concepts and ideas of **network support** architecture design for _Free Heroes of Might and Magic II_ project (fheroes2). **fheroes2** is a game engine for turn-based strategy called Heroes of Might and Magic 2. This game genre is based on a fact that only one player can execute an action at the time. In other words, it is not a real time game which requires instant updates of player statuses.
 
-Network support is an important but at the same time complex part of the project which requires detailed logic design. That is why this document exists. The complexity of network implementation leads to dividing it into separate stages.
+Network support is an important but at the same time complex part of the project which requires detailed logic design. That is why this document exists. The complexity of network implementation leads to dividing it into separate stages. All data being send through the network is based on big endianess.
+
+# Terminology
+* server - a machine running the application.
+* host - application which serves as a listener for the incoming connections.
+* client - application which connects to server through given IP address and port ID.
 
 # Stage 1 (completed)
 Integrate a third party library into fheroes2 project responsible for TCP/IP connection between clients (fheroes2 application) and between a client and server (to be developed separately). The library must be OS-independent and lightweight.
@@ -10,9 +15,9 @@ Integrate a third party library into fheroes2 project responsible for TCP/IP con
 **asio** library was chosen for this stage. `network` branch in the main repository was created with automated setup of the library.
 
 # Stage 2 (in progress)
-Implement basic handshaking between clients and initial messaging system integration.
+Implement basic handshaking between host and client, and make initial messaging system integration.
 
-- as any network implementation the smallest item in the messaging is a message. NetworkMessage is a base class for any kind of messaging. It is responsible for adding message header, message type and message body size which are not encrypted. The header for each message is `fh2` which is 3 bytes. The message type is 4 bytes. The size of the message body is 4 bytes. The pseudo code is shown below:
+- as any network implementation the smallest item in the messaging system is a message. `NetworkMessage` is a base class for this purpose. It is responsible for adding message header, message type (overridden by child classes) and message body size which are not encrypted. The header for each message is **fh2** which is 3 bytes. The message type is 4 bytes. The size of the message body is 4 bytes. The pseudo code is shown below:
 ```cpp
 namespace fheroes2
 {
@@ -39,7 +44,7 @@ namespace fheroes2
 }
 ```
 
-Enumeration of Network Messaging types is stored in a separate header:
+Enumeration of network messaging types is stored in a separate header:
 ```cpp
 namespace fheroes2
 {
@@ -51,9 +56,7 @@ namespace fheroes2
 }
 ```
 
-All data is stored using big endianess.
-
-- handshaking implementation includes a separate class which is responsible for generation of handshake messages and their validation. Handshake messages are used for verification of connecting applications and subsequent establishment of a secured connection between host and client. The handshake message must not be dependent on network library. The pseudo code of the class should look like this:
+- handshaking implementation includes a separate class which is responsible for generation of handshake messages and their validation. Handshake messages are used for verification of connecting applications and subsequent establishment of a secured connection between host and client. The handshake message must not be dependent on a network IO library. The pseudo code of the class should look like this:
 ```cpp
 namespace fheroes2
 {
@@ -79,14 +82,14 @@ namespace fheroes2
 }
 ```
 
-Handshake messaging works as a filter for invalid and spamming connections. Both handshake messages from client and from host are no encrypted. The handshake message from a client must include the following information:
+Handshake messaging works as a filter for invalid or spamming connections. Both handshake messages from client and host are no encrypted. The handshake message from a client includes the following information:
 1. Version of the game. 1 byte for major version, 1 byte for minor version and 1 byte for intermediate version. For example, 0x00090B corresponds to 0.9.11 version of the game. (3 bytes)
 
-Once the host receives the first handshake message it generates private and public keys. The reply message consists of:
-1. Reply code: 0x0 means that the original message from the client is valid. (1 byte)
-2. Public encryption key from the host. For stage 2 it can be all zeroes (16 bytes)
+Once the host receives the first handshake message it generates private and public keys. The reply message from the host consists of:
+1. Reply code: 0x00 means that the original message from the client is valid. (1 byte)
+2. Public encryption key from the host. For stage 2 it is all zeroes. (16 bytes)
 
-- encryption setup stage is mandatory for security reasons and to avoid cheating. Encryption is not network library dependent code. A pseudo code for this should look like:
+- encryption setup stage is mandatory for security reasons and to avoid cheating. Encryption is not network IO library dependent code. A pseudo code for this should look like:
 ```cpp
 namespace fheroes2
 {
@@ -106,7 +109,8 @@ namespace fheroes2
     };
 }
 ```
-- connection manager is responsible for all connections. This primary goal to accept conenction, handle messages and close connections when necessary. This is the only code dependent on network library. A pseudo code for the manager looks like:
+
+- connection manager is responsible for all connections. Its primary goal to accept connections, handle incoming data and close connections when necessary. This is the only code dependent on network IO library. A pseudo code for the manager looks like:
 ```cpp
 namespace fheroes2
 {
@@ -131,7 +135,7 @@ namespace fheroes2
 }
 ```
 
-The above class is not responsible for processing incoming connections. The only thing what it does is that it verifies message header (which is `fh2`) and size of the message. Once all required data is read it generates NetworkMessage which is later processed by NetworkMessageHandler.
+The above class is not responsible for processing incoming data. The only thing what it does is that it verifies message header (which is **fh2**) and the size of the message. Once all required data is read it generates NetworkMessage which is later processed by NetworkMessageHandler.
 
 - to process all incoming messages a dedicated message handler must exist. This is a pseudo code for this class:
 ```cpp
@@ -148,8 +152,11 @@ namespace fheroes2
 
         bool sendMessage( Message, ServerInfo );
 
-        // subscribe to process certain type of messages. NetworkMessageType can't be HANDSHAKE.
-        void subscribe( NetworkMessageType, CallbackFunction ); // CallbackFunction can be replaced by a class with a virtual method.
+        // subscribe to process certain type of messages. NetworkMessageTypes can't be HANDSHAKE.
+        void subscribe( NetworkMessageTypes, NetworkMessageSubscriptionPointer ); // NetworkMessageSubscription is a class
+
+        void unsubscribe( NetworkMessageSubscriptionPointer );
+
     private:
         enum State
         {
@@ -173,6 +180,29 @@ namespace fheroes2
 }
 ```
 
+- processing certain (except handshaking) messages are done outside any network related code. NetworkMessageSubscription class serves this purpose and can be overridden:
+```cpp
+namespace fheroes2
+{
+    class NetworkMessageSubscription
+    {
+    public:
+        NetworkMessageSubscription(); // by default constructor does nothing.
+
+        ~NetworkMessageSubscription(); // destructor calls unsubscribe() method of NetworkMessageHandler
+
+        void subscribe( std::set<NetworkMessageType> NetworkMessageTypes, waitTimeInSeconds );
+
+        void wait(); // synchronous waiting for an incoming message
+
+        bool isMessageReceived(); // asynchronous check whether a message is received.
+
+    private:
+        std::mutex _event; // the mutex is used for synchronization while waiting for the incoming message.
+    };
+}
+```
+
 # Stage 3
 
 Add human-readable text to be send over the network to be used in a chat before starting a map. This stage is important to test capabilities of the previous stages and verify that messaging system is stable and robust. The main idea is based on separate message type which contains the following information:
@@ -192,3 +222,6 @@ namespace fheroes2
     };
 }
 ```
+
+Stage 4
+Add variable host port instead of using a fixed port to avoid possible clashes with running on user's machine applications.
