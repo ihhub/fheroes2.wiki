@@ -128,7 +128,7 @@ namespace fheroes2
 }
 ```
 
-The above class is not responsible for processing incoming connections. The only thing what it does is that it verifies message header (which is `fh2) and size of the message. Once all required data is read it generates NetworkMessage which is later processed by NetworkMessageHandler.
+The above class is not responsible for processing incoming connections. The only thing what it does is that it verifies message header (which is `fh2`) and size of the message. Once all required data is read it generates NetworkMessage which is later processed by NetworkMessageHandler.
 
 - to process all incoming messages a dedicated message handler must exist. This is a pseudo code for this class:
 ```cpp
