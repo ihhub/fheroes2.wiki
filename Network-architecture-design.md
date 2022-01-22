@@ -71,9 +71,9 @@ namespace fheroes2
             NOT_A_HOST = 3 // client cannot connect to another application which is not marked as a host
         };
 
-        Message createRequestMessage( ServerInfo );
+        Message createRequestMessage( ConnectionInfo );
 
-        Message createReplyMessage( ServerInfo, clientHandshakeMessage, NetworkEncryption ); // NetworkEncryption is covered below
+        Message createReplyMessage( ConnectionInfo, clientHandshakeMessage, NetworkEncryption ); // NetworkEncryption is covered below
 
         ReturnCode verifyRequestMessage() const;
 
@@ -96,16 +96,16 @@ namespace fheroes2
     class NetworkEncryptionManager
     {
     public:
-        PublicKey addClient( ServerInfo );
+        PublicKey addClient( ConnectionInfo );
 
         // generate a response message using host public key. For simplification it can be encrypted `fheroes2` message.
-        Message createClientResponse( ServerInfo ); 
+        Message createClientResponse( ConnectionInfo ); 
 
-        bool encrypt( ServerInfo );
+        bool encrypt( ConnectionInfo );
 
-        bool decrypt( ServerInfo );
+        bool decrypt( ConnectionInfo );
 
-        void removeConnection( ServerInfo );
+        void removeConnection( ConnectionInfo );
     };
 }
 ```
@@ -123,11 +123,11 @@ namespace fheroes2
 
         bool connect( IPAddress, PortId ); // establish a connection to a host
 
-        void closeConnection( ServerInfo );
+        void closeConnection( ConnectionInfo );
 
         void closeAllConnections();
 
-        bool sendMessage( Message, ServerInfo ); // this method must be called only from NetworkMessageHandler.
+        bool sendMessage( Message, ConnectionInfo ); // this method must be called only from NetworkMessageHandler.
 
     private:
         // A callback function to accept or decline an incoming connection from a client.
@@ -148,13 +148,13 @@ namespace fheroes2
     class NetworkMessageHandler
     {
     public:
-        void addIncomingMessage( Message &&, ServerInfo ); // this method adds a message into a queue which is processed in a separate thread
+        void addIncomingMessage( Message &&, ConnectionInfo ); // this method adds a message into a queue which is processed in a separate thread
 
-        void closeConnection( ServerInfo ); // should be called only by ConnectionManager to clear all remaining data here
+        void closeConnection( ConnectionInfo ); // should be called only by ConnectionManager to clear all remaining data here
 
-        void addHostInfo( ServerInfo ); // used upon connecting to a host
+        void addHostInfo( ConnectionInfo ); // used upon connecting to a host
 
-        bool sendMessage( Message, ServerInfo );
+        bool sendMessage( Message, ConnectionInfo );
 
         // subscribe to process certain type of messages from a particular server. NetworkMessageTypes can't be HANDSHAKE.
         void subscribe( NetworkMessageTypes, ServerInfo, NetworkMessageSubscriptionPointer ); // NetworkMessageSubscription is a class
