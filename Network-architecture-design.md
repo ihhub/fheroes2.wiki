@@ -156,8 +156,8 @@ namespace fheroes2
 
         bool sendMessage( Message, ServerInfo );
 
-        // subscribe to process certain type of messages. NetworkMessageTypes can't be HANDSHAKE.
-        void subscribe( NetworkMessageTypes, NetworkMessageSubscriptionPointer ); // NetworkMessageSubscription is a class
+        // subscribe to process certain type of messages from a particular server. NetworkMessageTypes can't be HANDSHAKE.
+        void subscribe( NetworkMessageTypes, ServerInfo, NetworkMessageSubscriptionPointer ); // NetworkMessageSubscription is a class
 
         void unsubscribe( NetworkMessageSubscriptionPointer );
 
