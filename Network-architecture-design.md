@@ -157,7 +157,7 @@ namespace fheroes2
         bool sendMessage( Message, ConnectionInfo );
 
         // subscribe to process certain type of messages from a particular server. NetworkMessageTypes can't be HANDSHAKE.
-        void subscribe( NetworkMessageTypes, ServerInfo, NetworkMessageSubscriptionPointer ); // NetworkMessageSubscription is a class
+        void subscribe( NetworkMessageTypes, ConnectionInfo, NetworkMessageSubscriptionPointer ); // NetworkMessageSubscription is a class
 
         void unsubscribe( NetworkMessageSubscriptionPointer );
 
@@ -171,9 +171,9 @@ namespace fheroes2
             READY = 4
         };
 
-        std::queue<std::pair<ServerInfo>, Message> _messageQueue;
+        std::queue<std::pair<ConnectionInfo>, Message> _messageQueue;
 
-        std::map<ServerInfo, State> _serverInfo;
+        std::map<ConnectionInfo, State> _connectionInfo;
 
         NetworkEncryptionManager _encryptionManager;
 
