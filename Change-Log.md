@@ -6,6 +6,7 @@
 - Add ability to generate German letters for any version of the game and update Russian, Polish, German and French translations
 - Fix multiple places with battle logic and interface
 - Add Betrayal scenarios for Roland and Archibald campaigns
+- Add ability to view dead monster information during battle
 - Over _**60**_ bugs fixed since 0.9.11 release
 
 ### Full changelog:
