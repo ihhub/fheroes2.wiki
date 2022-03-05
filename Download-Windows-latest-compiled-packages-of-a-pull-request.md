@@ -1,6 +1,6 @@
 Only compiled packages from master branch are uploaded to GitHub Releases. In order to download a compiled game engine from a specific branch please follow the below instructions.
 
-1. Open the specific pull request under [Pull requests](https://github.com/ihhub/fheroes2/pulls) section.
+1. Open a specific pull request in the [Pull requests](https://github.com/ihhub/fheroes2/pulls) section.
 2. Scroll down to the end of the page and click the **Show All Checks** link:
 
 ![image](https://user-images.githubusercontent.com/32623900/156895600-f721b250-dd42-429a-9bdd-ac6f67f75e45.jpg)
