@@ -1,13 +1,18 @@
 Only compiled packages from master branch are uploaded to GitHub Releases. In order to download a compiled game engine from a specific branch please follow the below instructions.
 
 1. Open the specific pull request under [Pull requests](https://github.com/ihhub/fheroes2/pulls) section.
-2. Scroll down to the end of the page and click **Show All Checks**:
-![image](https://user-images.githubusercontent.com/19829520/111031608-55acdf00-8443-11eb-88b2-f17b04c882c9.png)
-3. Scroll among multiple items to find `continuous-integration/appveyor/pr — AppVeyor build succeeded` and click **Details**:
-![image](https://user-images.githubusercontent.com/19829520/111031625-6a897280-8443-11eb-8219-8868688ca0f8.png)
-4. On a new page click on your designed build configuration:
-![image](https://user-images.githubusercontent.com/19829520/111031655-97d62080-8443-11eb-862b-fb645b6babc5.png)
-5. On a new page click **Artifacts**:
-![image](https://user-images.githubusercontent.com/19829520/111031684-b76d4900-8443-11eb-8f43-c84674981124.png)
-6. Click to download the archive:
-![image](https://user-images.githubusercontent.com/19829520/111031736-f56a6d00-8443-11eb-96cf-982ce3cc4c74.png)
+2. Scroll down to the end of the page and click the **Show All Checks** link:
+
+![image](https://user-images.githubusercontent.com/32623900/156895600-f721b250-dd42-429a-9bdd-ac6f67f75e45.jpg)
+
+3. Scroll through the list to find the `MSVC / MSVC ...` item and click the **Details** link:
+
+![image](https://user-images.githubusercontent.com/32623900/156895611-99dfbdfe-262f-4e81-bf69-b584b57f6567.jpg)
+
+4. On the new page, click the **Summary** link:
+
+![image](https://user-images.githubusercontent.com/32623900/156895647-0ce470fe-b4a3-4cf4-8026-fa76e05b7178.jpg)
+
+5. Scroll down to the end of the page and click on one of the following links to download the archive:
+
+![image](https://user-images.githubusercontent.com/32623900/156895717-f3d4e9ad-0ffa-4fe3-9c1f-15bb6c8a4e44.jpg)
