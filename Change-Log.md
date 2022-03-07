@@ -1,7 +1,7 @@
 ## version 0.9.13 (07 March 2022)
 
 ### Release highlights:
-- Improve AI behavior in battles and on map, including hero recruitment, building castles and to be more aggressive while loosing game
+- Improve AI behavior in battles and on map, including hero recruitment, building castles and to be more aggressive while losing the game
 - Fix many music and sound related issues like missing sounds for objects, Vampire movement in battle, incorrect music after switching castles
 - Add initial implementation of Text Support mode to allow people with vision issues to play the game
 - Scrollbars in the game are scalable according to the number of elements in the list
