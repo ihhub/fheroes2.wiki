@@ -7,7 +7,7 @@
 - Scrollbars in the game are scalable according to the number of elements in the list
 - Most of dialogs containing icons of artifacts, spells and etc allow to get extra information by right mouse clicking on these icons
 - Add support of official Czech translation of the game and fix various general translation related issues
-- Awards and choices in campaigns are not right mouse clickable allowing player to get detailed information about each item
+- Awards and choices in campaigns are now right mouse clickable allowing player to get detailed information about each item
 - Over _**50**_ bugs fixed since 0.9.12 release
 
 ### Full changelog:
