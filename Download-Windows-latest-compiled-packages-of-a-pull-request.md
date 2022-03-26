@@ -7,7 +7,7 @@ Only compiled packages from master branch are uploaded to GitHub Releases. In or
 
 3. Scroll through the list to find the `Pull Request / MSVC / MSVC ...` item and click the **Details** link:
 
-![image](https://user-images.githubusercontent.com/32623900/156895611-99dfbdfe-262f-4e81-bf69-b584b57f6567.jpg)
+![image](https://user-images.githubusercontent.com/32623900/160258235-0569dcef-a4f3-4bcf-842b-d5bcf2931d93.jpg)
 
 4. On the new page, click the **Summary** link:
 
