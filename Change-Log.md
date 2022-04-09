@@ -6,7 +6,7 @@
 - Add native support for Norwegian and Italian fonts as well as update most of supported languages
 - Improve AI behavior and now it knows how to use Dimension Door spell
 - Add support of FLAC and MP3 in-game music files
-- Over _**60**_ bugs fixed since 0.9.13 release
+- Over _**50**_ bugs fixed since 0.9.13 release
 
 ### Full changelog:
 - generate Italian "Battle Only" button
