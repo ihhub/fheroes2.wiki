@@ -1,6 +1,13 @@
 ## version 0.9.14 (09 April 2022)
 
 ### Release highlights:
+- Rework the whole logic related to Artifacts fixing many issues, incorrect behavior and missing descriptions
+- Speed up video loading by more than 3 times and improvement of loading game resources
+- Add native support for Norwegian and Italian fonts as well as update most of supported languages
+- Improve AI behavior and especially now it knows how to use Dimension Door spell
+- Add standalone macOS application support
+- Add support of FLAC and MP3 files
+- Over _**60**_ bugs fixed since 0.9.13 release
 
 ### Full changelog:
 - generate Italian "Battle Only" button
