@@ -2,7 +2,7 @@
 
 ### Release highlights:
 - Rework the whole logic related to Artifacts fixing many issues, incorrect behavior and missing descriptions
-- Speed up video loading by more than 3 times and improvement of loading game resources
+- Speed up video loading by more than 3 times and improve game resources loading
 - Add native support for Norwegian and Italian fonts as well as update most of supported languages
 - Improve AI behavior and especially now it knows how to use Dimension Door spell
 - Add standalone macOS application support
