@@ -1,4 +1,5 @@
-There are many ideas how to improve the game and add new content. The ideas can range from modifying behavior of some objects to large scale rendering options. However, not every single option can be implemented into the game to avoid hundred option game when players are overwhelmed with too many checkboxes or toggles. In order to standardize proposed ideas and make them UI-friendly any new option proposed to the game must meet the below criteria:
+There are many ideas how to improve the game and add new content. The ideas can range from modifying behavior of some objects to large scale rendering options. However, not every single option can be implemented into the game to avoid hundred options' game when players are overwhelmed with too many checkboxes or toggles. In order to standardize proposed ideas and make them UI-friendly any new options proposed to the game must meet the below criteria:
+
 1. The **title** of the option must be **short** and consists of maximum 2-3 words. For example, "Cursor type" or "Combat Info". Very long names like "Peasants behave like Vampires" are not acceptable.
 
 2. The **title** of the option must be clear and **understandable** without further explanation. For example, "Music volume" stands for the volume of music in the game, while "Random creatures after battles" is not clear and requires more explanation.
