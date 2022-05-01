@@ -15,3 +15,5 @@ Existing icons must not be reused especially within a dialog where the same icon
 5. No **specific numbers** applied to objects / artifacts / creatures within the game. For example, "Peasants have extra 2 HP" is not acceptable as it rises questions like "why 2 but not 3?" or "how about other monsters?"
 
 6. Each new feature should be proposed in [Discussions](https://github.com/ihhub/fheroes2/discussions) sections before making a pull request.
+
+7. The new feature must be approved by the majority of the main team. A single person opinion is important but if most of people do not like the option (by providing a reasonable explanation) then the option must be modified or declined.
