@@ -16,4 +16,4 @@ Existing icons must not be reused especially within a dialog where the same icon
 
 6. Each new feature should be proposed in [Discussions](https://github.com/ihhub/fheroes2/discussions) section before making a pull request.
 
-7. The new feature must be approved by the majority of the main team. A single person opinion is important but if most of people do not like the option (by providing a reasonable explanation) then the option must be modified or declined.
+7. The new feature must be approved by the majority of the main team. A single person's opinion is important but if the most of people do not like the option (by providing a reasonable explanation) then the option must be modified or declined.
