@@ -183,7 +183,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Show army order during battle
 
-![Army order](https://i85.servimg.com/u/f85/20/25/62/08/army_o10.png)
+![Army order](https://i85.servimg.com/u/f85/20/25/62/08/order10.png)
 
 ***
 ### Save file list shows the date each file has been overwritten
