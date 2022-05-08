@@ -49,7 +49,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Creature's movement area is divided into separate hexes
 
-![Movement hexes](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_11.gif)
+![Movement hexes](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_41.gif)
 
 ***
 ### Double hex highlight for "big" creatures
