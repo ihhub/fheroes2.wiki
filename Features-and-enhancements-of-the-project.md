@@ -9,7 +9,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Higher resolution selection
 
-![Resolution select](https://i85.servimg.com/u/f85/20/25/62/08/resolu10.png)
+![Resolution select](https://i85.servimg.com/u/f85/20/25/62/08/untitl10.png)
 
 ***
 ### New configuration dialog
