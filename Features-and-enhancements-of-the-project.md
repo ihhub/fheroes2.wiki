@@ -126,8 +126,9 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Added missing part of a farm in Knight town
 
-![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_23.gif)
+![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_50.gif)
 
+<sup>[*]</sup> A shadow from a castle in front of field was also removed.
 ***
 ### Icon for original or expansion map types
 
