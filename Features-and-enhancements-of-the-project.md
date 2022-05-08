@@ -116,7 +116,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### New mass spell icons, rendered from the original ones
 
-![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_20.gif)
+![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_49.gif)
 
 ***
 ### Switch town buttons at construction screen
