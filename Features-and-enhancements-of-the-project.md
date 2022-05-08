@@ -111,7 +111,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Kingdom income window in castle screen
 
-![Income window](https://i85.servimg.com/u/f85/20/25/62/08/income10.png)
+![Income window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_48.gif)
 
 ***
 ### New mass spell icons, rendered from the original ones
