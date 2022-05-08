@@ -70,7 +70,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Larger creature counters
 
-![Larger counters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_14.gif)
+![Larger counters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_42.gif)
 
 ***
 ### Mass spell casting area
