@@ -85,7 +85,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### New "Town Portal" spell UI
 
-![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_22.gif) ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_21.gif)
+![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_44.gif) ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_45.gif)
 
 ***
 ### New button to check hero info in multiple game dialogs
