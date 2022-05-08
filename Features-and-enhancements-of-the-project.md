@@ -128,11 +128,11 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 ![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_50.gif)
 
-<sup>[*]</sup> A shadow from a castle in front of field was also removed.
+<sup>[*]</sup> A shadow from a castle in front of the field was also removed.
 ***
 ### Icon for original or expansion map types
 
-![Icon](https://i85.servimg.com/u/f85/20/25/62/08/expans10.png)
+![Icon](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_51.gif)
 
 ***
 ### Added missing part of Captain's Quarters in Barbarian town
