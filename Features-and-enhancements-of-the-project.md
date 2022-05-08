@@ -14,7 +14,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### New configuration dialog
 
-![Settings](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_26.gif)
+![Settings](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_40.gif)
 
 ***
 ### Instant battle option
