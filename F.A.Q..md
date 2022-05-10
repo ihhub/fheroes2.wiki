@@ -1,5 +1,5 @@
 ### Q: What is fheroes2?
-**Free Heroes of Might and Magic II** (fheroes2) is a recreation of HoMM2 game engine.
+**fheroes2** is a recreation of Heroes of Might and Magic II game engine.
 
 This open source multi-platform project, written from scratch, is designed to reproduce the original game with significant improvements in the gameplay, graphics and logic (including support for high-resolution graphics, improved AI, numerous fixes and UI improvements), breathing new life into one of the most addictive turn-based strategies.
 
@@ -10,7 +10,7 @@ No. fheroes2 project is **not** a mod. Mods are reverse-engineered modifications
 Yes, absolutely. It is a free open source project.
 
 ### Q: How can I contribute to the project?
-**Free Heroes of Might and Magic II** (fheroes2) is a collaboration project of a team of people from many areas. The team includes developers, QA engineers (testers), music/audio composers, 2D artists and most importantly - players. Here are many areas which you can contribute to the project:
+**fheroes2** is a collaboration project of a team of people from many areas. The team includes developers, QA engineers (testers), music/audio composers, 2D artists and most importantly - players. Here are many areas which you can contribute to the project:
 - **development**. The biggest area. Basic programming skills are required (even if it's not C++ language) to solve some issues. We have a huge variety of bugs to be fixed and features to be implemented. You can try your skills by picking issues which have **Good first issue** label on them. The project has automated CI/CD pipeline which helps any developer to find some weak places in their code. Also every pull request goes through proper code review to keep the quality of the source code.
 - **testing**. Since we have a lot of changes being committed we sometimes struggle in time to test all of them. First of all, not all bugs or missing features have been discovered. Secondly, each pull request from a developer ideally should go through testing stage before being merged. It could look like an easy area but it's very tedious as it requires a lot of patience.
 - **design/art**. We're going to expand the game by introducing a brand new add-on. Our team is lacking of very good pixel art designers who can help us adding new content. So a person who is willing to help with pixel art would receive a bunch of tasks to work with starting from a simple one image design. You can ask more information in our [Discord server](https://discord.gg/xF85vbZ).
