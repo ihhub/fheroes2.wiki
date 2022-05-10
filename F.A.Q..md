@@ -19,7 +19,7 @@ Yes, absolutely. It is a free open source project.
 - **story writing** or narrative writing. The campaign in the upcoming add-on needs an extensive story as the main driver. The team has sketches about the campaign story line but we need impressively expand it with details and side quests. You can ask more information in our [Discord server](https://discord.gg/xF85vbZ).
 - **voice acting**. The campaign in the upcoming add-on will require voice actors to make a rich experience of a story-line. You can ask more information in our [Discord server](https://discord.gg/xF85vbZ).
 - **video**. The campaign in the upcoming add-on will require (most likely 3D based) video entries to explain the story-line. You can ask more information in our [Discord server](https://discord.gg/xF85vbZ).
-- **support**. Anyone can support the project either by spreading the word about it or making a donation (via [Patreon](https://www.patreon.com/fheroes2)) which will used for the future improvements of the project.
+- **support**. Anyone can support the project either by spreading the word about it or making a donation (via [Patreon](https://www.patreon.com/fheroes2)) which will be used for the future improvements of the project.
 
 
 ### Q: I have save files from the original Heroes of Might and Magic II. Does fheroes2 support them?
