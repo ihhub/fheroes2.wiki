@@ -1,6 +1,6 @@
 # Introduction
 
-This document contains concepts and ideas of **network support** architecture design for _Free Heroes of Might and Magic II_ project (fheroes2). **fheroes2** is a game engine for turn-based strategy called Heroes of Might and Magic 2. This game genre is based on a fact that only one player can execute an action at the time. In other words, it is not a real time game which requires instant updates of player statuses.
+This document contains concepts and ideas of **network support** architecture design for _fheroes2_ project. **fheroes2** is a game engine for turn-based strategy called Heroes of Might and Magic 2. This game genre is based on a fact that only one player can execute an action at the time. In other words, it is not a real time game which requires instant updates of player statuses.
 
 Network support is an important but at the same time complex part of the project which requires detailed logic design. That is why this document exists. The complexity of network implementation leads to dividing it into separate stages. All data being send through the network is based on big endianess.
 
