@@ -216,3 +216,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ![Original flags color](https://i.servimg.com/u/f85/20/25/62/08/ezgif_54.gif) ![fheroes2 new colors](https://i.servimg.com/u/f85/20/25/62/08/ezgif_55.gif)
 
 ***
+### Castle flags in a Wizard city correspond player's color
+
+![Original flags color](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_63.gif) ![fheroes2 new colors](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_62.gif)
+
+***
