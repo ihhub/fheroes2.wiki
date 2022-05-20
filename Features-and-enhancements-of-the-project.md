@@ -137,7 +137,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Added missing part of Captain's Quarters in Barbarian town
 
-![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_24.gif)
+![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_59.gif)
 
 ***
 ### Location within OS and map name could be checked through save file info
