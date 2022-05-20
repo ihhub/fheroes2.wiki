@@ -171,7 +171,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Fixed multiple objects rendering in Barbarian city
 
-![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_34.gif)
+![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_58.gif)
 
 ***
 ### Fixed multiple objects rendering in Sorceress city
