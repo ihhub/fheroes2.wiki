@@ -176,7 +176,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Fixed multiple objects rendering in Sorceress city
 
-![Sorceress city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_35.gif)
+![Sorceress city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_56.gif)
 
 <sup>[*]</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
 ***
