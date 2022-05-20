@@ -161,9 +161,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Glowing frame for selected creature or artifact at hero meeting dialog
 
-![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/22_og10.png) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_32.gif)
+![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_52.gif) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_52.gif)
 
-<sup>[*]</sup> In the original game selected item has white frame, which can hardly be distinguished, especially at higher resolutions.
 ***
 ### Visited Shrine and Witch Hut info shows which skill or spell a hero can study there
 
