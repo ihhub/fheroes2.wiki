@@ -151,7 +151,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Fixed part of Cavalry sprite being rendered with wrong colors
 
-![Cavalry fix](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_29.gif)
+![Cavalry fix](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_60.gif)
 
 ***
 ### Check hero info during battle
