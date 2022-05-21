@@ -226,3 +226,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ![Castle flag overlay](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_64.gif)
 
 ***
+### Size adaptive game scroll bars
+
+![Scrollbars](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_65.gif)
+
+***
