@@ -17,6 +17,12 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ![Settings](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_40.gif)
 
 ***
+###
+
+![Language selection](https://i85.servimg.com/u/f85/20/25/62/08/lang10.png)
+
+<sup>[*]</sup> Language selection is available for any version of the original game, however assets containing text and voice acting will remain on the native language.
+***
 ### Instant battle option
 
 ![Instant battle switch](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_12.gif)
