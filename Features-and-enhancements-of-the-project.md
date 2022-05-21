@@ -23,6 +23,11 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 <sup>[*]</sup> Language selection is available for any version of the original game, however assets containing text and voice acting will remain on the native language.
 ***
+### Hot keys list
+
+![Hot keys](https://i85.servimg.com/u/f85/20/25/62/08/hot_ke10.png)
+
+***
 ### Instant battle option
 
 ![Instant battle switch](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_12.gif)
