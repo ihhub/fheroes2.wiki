@@ -210,7 +210,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Added shadow for a spell book at adventure map and battle screens
 
-![Book Shadow](https://i85.servimg.com/u/f85/20/25/62/08/book_s11.png)
+![Book Shadow](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_70.gif)
+
 ***
 ### All images of mage guilds are centered in guild spell window
 
