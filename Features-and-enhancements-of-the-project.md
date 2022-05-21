@@ -198,7 +198,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Save file list shows the date each file has been overwritten
 
-![Save file list](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_36.gif)
+![Save file list](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_67.gif)
 
 <sup>[*]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
