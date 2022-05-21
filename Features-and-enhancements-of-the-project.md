@@ -117,7 +117,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Visited status for multiple objects on an adventure map
 
-![Visited objects](https://i85.servimg.com/u/f85/20/25/62/08/visite10.png)
+![Visited objects](https://i85.servimg.com/u/f85/20/25/62/08/visite11.png)
 
 ***
 ### Kingdom income window in castle screen
