@@ -214,7 +214,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### All images of mage guilds are centered in guild spell window
 
-![Sorceress guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_38.gif) ![Knight guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_39.gif)
+![Sorceress guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_69.gif) ![Knight guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_68.gif)
 
 ***
 ### Extended spell info in hero spell book
