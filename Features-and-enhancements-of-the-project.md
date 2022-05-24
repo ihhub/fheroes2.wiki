@@ -35,7 +35,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Restart battle in manual mode
 
-![Restart button](https://i85.servimg.com/u/f85/20/25/62/08/restar11.png)
+![Restart button](https://i85.servimg.com/u/f85/20/25/62/08/restar12.png)
 
 ***
 ### Ctrl/Alt/Shift keys for army rearrangement
