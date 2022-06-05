@@ -1,3 +1,3 @@
 Welcome to the fheroes2 wiki!
 
-The right side of this page contains a list of links for other wiki pages.
+![](https://repository-images.githubusercontent.com/205404938/bc5eed00-069a-11eb-80e0-094a5698cab5)
