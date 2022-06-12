@@ -1,6 +1,15 @@
 ## version 0.9.16 (12 June 2022)
 
 ### Release highlights:
+- Introduce music resuming while switching tracks for MP3, FLAC and OGG music formats
+- Add 3D audio option for objects on Adventure Map
+- Fix all map lose / win conditions and make AI be aware of them
+- Add Campaign High Scores
+- Improve German, Polish, Ukrainian, Romanian translations and add Belarusian translation
+- Speed up AI by average 10%
+- Fix rendering of Red Tower of Sorceress castle
+- Rework "No interface" option
+- Over _**40**_ bugs are fixed since 0.9.15 release
 
 ### Full changelog:
 - add Flatpak support
