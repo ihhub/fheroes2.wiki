@@ -5,7 +5,7 @@
 - Add 3D audio option for objects on Adventure Map
 - Fix all map lose / win conditions and make AI be aware of them
 - Add Campaign High Scores
-- Improve German, Polish, Ukrainian, Romanian translations and add Belarusian translation
+- Improve German, Polish, Ukrainian, Romanian translations and add Belarusian, Spanish and Swedish translations
 - Speed up AI by average 10%
 - Fix rendering of Red Tower of Sorceress castle
 - Rework "No interface" option
