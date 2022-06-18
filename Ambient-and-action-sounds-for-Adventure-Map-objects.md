@@ -69,3 +69,5 @@ This document contains information about ambient sounds of Adventure Map objects
 | Jail |  |
 | Hut of the Magi |  |
 | Eye of the Magi |  |
+| Cave |  |
+| Lean-To |  |
