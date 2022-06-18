@@ -1,26 +1,26 @@
 This document contains information about ambient sounds of Adventure Map objects. These sounds appear when a hero or town is located nearby the objects. Most of these objects have an extra action (or even more than 1) sound upon interacting with them.
 
-| Object name | Ambient sound ID |
-| ----------- | ---------------- |
-| Buoy | 00 |
+| Object name | Ambient sound ID | Action Sound |
+| ----------- | ---------------- | ------------ |
+| Buoy | 00 | 
 | Shipwreck | 01 |
 | Derelict Ship | 01 |
 | Coast | 02 |
-| Oracle | 03 |
+| Oracle | 03 | NA |
 | Stoneliths | 04 |
 | Volcano (unused for now) | 05 |
 | Lava Pool | 06 |
-| Alchemist Lab | 07 |
+| Alchemist Lab | 07 | NA (same to mines)
 | ***???*** | ***08*** |
-| Water Wheel | 09 |
-| Campfire | 10 |
-| Windmill | 11 |
+| Water Wheel | 09 | + |
+| Campfire | 10 | NA |
+| Windmill | 11 | + |
 | Artesian Spring | 12 |
-| Fountain | 12 |
+| Fountain | 12 | + |
 | Water Lake | 13 |
 | Watering Hole | 13 |
 | River stream | 14 |
-| Mines | 15 |
+| Mines | 15 | NA |
 | Sawmill | 16 |
 | Daemon Cave | 17 |
 | Shrine (level 1) | 18 |
