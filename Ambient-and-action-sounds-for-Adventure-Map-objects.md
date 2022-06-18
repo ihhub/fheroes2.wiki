@@ -37,3 +37,20 @@ This document contains information about ambient sounds of Adventure Map objects
 | Archer House | 25 |
 | Freeman's Foundry | 26 |
 | Volcano | 27 |
+| Tree of Knowledge |  |
+| Watch Tower |  |
+| Tree House |  |
+| Dragon City |  |
+| Lighthouse |  |
+| Standing Stones |  |
+| Idol |  |
+| Sign | N.A. |
+| Mercenary Camp |  |
+| Witch Doctor's Hut |  |
+| Observation Tower |  |
+| Gazebo |  |
+| Fort |  |
+| Wagon Camp |  |
+| Magic Well |  |
+| Obelisk |  |
+| Graveyard |  |
