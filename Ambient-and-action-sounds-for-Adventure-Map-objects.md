@@ -54,3 +54,18 @@ This document contains information about ambient sounds of Adventure Map objects
 | Magic Well |  |
 | Obelisk |  |
 | Graveyard |  |
+| Alchemist's Tower |  |
+| Tree City |  |
+| Halfling Hole |  |
+| Barrow Mounds |  |
+| Faerie Ring |  |
+| Earth Summoning Altar |  |
+| Air Summoning Altar |  |
+| Water Summoning Altar |  |
+| Fire Summoning Altar |  |
+| Tent |  |
+| Barrier |  |
+| Stables |  |
+| Jail |  |
+| Hut of the Magi |  |
+| Eye of the Magi |  |
