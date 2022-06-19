@@ -1,5 +1,7 @@
 This document contains information about ambient sounds of Adventure Map objects. These sounds appear when a hero or town is located nearby the objects. Most of these objects have an extra action (or even more than 1) sound upon interacting with them.
 
+All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. The format is WAV RIFF.
+
 | Object name | Ambient sound ID | Action Sound |
 | ----------- | ---------------- | ------------ |
 | Buoy | 00 | 
