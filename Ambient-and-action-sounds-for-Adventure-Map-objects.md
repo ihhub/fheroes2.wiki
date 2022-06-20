@@ -100,10 +100,10 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Shrine (level 1) | + |
 | Shrine (level 2) | + |
 | Shrine (level 3) | + |
-| Stones (tile Id 200, object index 183) |  |
+| Stones (tile Id 200, object index 183) | NA |
 | ***???-20*** |  |
-| Tarpit |  |
-| Trading Post |  |
+| Tarpit | NA |
+| Trading Post | - |
 | ***???-23*** |  |
 | Ruins |  |
 | Peasant Hut |  |
