@@ -85,7 +85,6 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Volcano (unused for now) | NA |
 | Lava Pool | NA |
 | Alchemist Lab | - | Capturing sound <sup>[1]</sup> |
-| ***???-08*** | |
 | Water Wheel | + |  
 | Campfire | - |
 | Windmill | + |
@@ -104,7 +103,6 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | ***???-20*** |  |
 | Tarpit | NA |
 | Trading Post | - |
-| ***???-23*** |  |
 | Ruins |  |
 | Peasant Hut |  |
 | Dwarf Cottage |  |
