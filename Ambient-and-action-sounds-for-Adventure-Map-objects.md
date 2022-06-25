@@ -107,7 +107,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Dwarf Cottage | + |
 | Archer House | + |
 | Freeman's Foundry | - |
-| Volcano |  |
+| Volcano | NA |
 | Tree of Knowledge | + |
 | Watch Tower | + |
 | Tree House | + |
