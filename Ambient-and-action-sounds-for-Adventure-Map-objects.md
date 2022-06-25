@@ -100,46 +100,45 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Shrine (level 2) | + |
 | Shrine (level 3) | + |
 | Stones (tile Id 200, object index 183) | NA |
-| ***???-20*** |  |
 | Tarpit | NA |
 | Trading Post | - |
-| Ruins |  |
-| Peasant Hut |  |
-| Dwarf Cottage |  |
-| Archer House |  |
-| Freeman's Foundry |  |
+| Ruins | - |
+| Peasant Hut | + |
+| Dwarf Cottage | + |
+| Archer House | + |
+| Freeman's Foundry | - |
 | Volcano |  |
-| Tree of Knowledge |  |
-| Watch Tower |  |
-| Tree House |  |
-| Dragon City |  |
-| Lighthouse |  |
-| Standing Stones |  |
-| Idol |  |
-| Sign | N.A. |
-| Mercenary Camp |  |
-| Witch Doctor's Hut |  |
-| Observation Tower |  |
-| Gazebo |  |
-| Fort |  |
-| Wagon Camp |  |
-| Magic Well |  |
-| Obelisk |  |
-| Graveyard |  |
-| Alchemist's Tower |  |
-| Tree City |  |
-| Halfling Hole |  |
-| Barrow Mounds |  |
-| Faerie Ring |  |
-| Earth Summoning Altar |  |
-| Air Summoning Altar |  |
-| Water Summoning Altar |  |
-| Fire Summoning Altar |  |
-| Tent |  |
-| Barrier |  |
-| Stables |  |
-| Jail |  |
-| Hut of the Magi |  |
-| Eye of the Magi |  |
+| Tree of Knowledge | + |
+| Watch Tower | + |
+| Tree House | + |
+| Dragon City | + |
+| Lighthouse | + |
+| Standing Stones | + |
+| Idol | + |
+| Sign | - |
+| Mercenary Camp | + |
+| Witch Doctor's Hut | + |
+| Observation Tower | + |
+| Gazebo | + |
+| Fort | + |
+| Wagon Camp | + |
+| Magic Well | + |
+| Obelisk | + |
+| Graveyard | + |
+| Alchemist's Tower | - |
+| Tree City | + |
+| Halfling Hole | + |
+| Barrow Mounds | - |
+| Faerie Ring | + |
+| Earth Summoning Altar | - |
+| Air Summoning Altar | - |
+| Water Summoning Altar | - |
+| Fire Summoning Altar | - |
+| Tent | + |
+| Barrier | - |
+| Stables | + |
+| Jail | + |
+| Hut of the Magi | - |
+| Eye of the Magi | - |
 | Cave |  |
 | Lean-To |  |
