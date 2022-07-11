@@ -3,6 +3,7 @@
 ### Release highlights:
 
 ### Full changelog:
+- fix possible crashes during sound playback
 - always ask about rewriting an existing save file
 - allow to remap Hotkeys within the game
 - fix distance evaluation during Scouting
