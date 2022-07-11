@@ -1,6 +1,13 @@
 ## version 0.9.17 (11 July 2022)
 
 ### Release highlights:
+- Further audio improvement: add a sound for Freeman's Foundry, fix delays in MIDI music, fix many issues and crashes related to audio
+- Expand initial Evil Interface to another in-game dialogs and elements
+- Huge AI improvement: add Courier role for heroes, AI defend castles more aggressively and hires heroes efficiently
+- Add ability to change hotkeys within the game
+- Improve Polish, Ukrainian, French and Norwegian translations
+- Fix several places related to logic on Adventure Map
+- Over _**40**_ bugs are fixed since 0.9.16 release
 
 ### Full changelog:
 - fix possible crashes during sound playback
