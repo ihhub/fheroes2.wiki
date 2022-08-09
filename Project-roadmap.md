@@ -1,3 +1,5 @@
+All information presented in this document could be changed based on development progress and external conditions.
+
 | Goal | Milestone | Date | Description |
 |------|-----------|------|-------------|
 | Replication of the original game | 1.0 | 2022 | Full implementation of the original game with most of bugs and graphical issues from the original being fixed |
