@@ -2,7 +2,7 @@
 
 ### Release highlights:
 - Fix many issues related to music MIDI playback on Windows
-- MIDI playback on all devices will sound the same since the engine uses custom sound font
+- MIDI playback on all devices will sound the same since the engine uses custom sound font (Windows OS only)
 - Rework of Adventure Map rendering to fix many issues with heroes, boats and objects on the Map, their order of rendering and conditions
 - Fix logical issues related to number of monsters in objects and their distribution in battles
 - Over _**50**_ bugs are fixed since 0.9.17 release
