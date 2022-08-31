@@ -20,3 +20,5 @@ The project is under **GNU GPL v2** license and every source file of the project
  *   59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.             *
  ***************************************************************************/
 ```
+
+GitHub Actions pipeline takes care about missing header and notifies developers.
