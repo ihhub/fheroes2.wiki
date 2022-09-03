@@ -4,7 +4,8 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Special characteristics for each creature in creature info window
 
-![Special Characteristics](https://i.servimg.com/u/f85/20/25/62/08/creatu10.png)
+![Special Characteristics](https://user-images.githubusercontent.com/55348946/188264403-58e6b1b4-2aef-4970-8d14-6efae756ec27.png)
+
 
 ***
 ### Higher resolution selection
@@ -14,7 +15,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### New configuration dialog
 
-![Settings](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_40.gif)
+![Settings](https://user-images.githubusercontent.com/55348946/188264446-90ed058c-911c-4072-91a9-46a9bc4ec22f.png)
 
 ***
 ### Multiple language support
