@@ -46,58 +46,59 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Buttons for splitting into several equal stacks
 
-![Fast split buttons](https://i85.servimg.com/u/f85/20/25/62/08/fast_s10.png)
+![Fast split buttons](https://user-images.githubusercontent.com/55348946/188267102-60111953-e5f4-4480-b813-346e1596e1d9.png)
 
 ***
 ### Spell duration in creature info window during battle
 
-![Spell duration counter](https://i85.servimg.com/u/f85/20/25/62/08/spell_11.png)
+![Spell duration counter](https://user-images.githubusercontent.com/55348946/188267128-6e48e9e2-82a8-4978-ac32-b8f07a434a5a.png)
 
 ***
 ### Spell description in creature info window during battle
 
-![Spell description](https://i85.servimg.com/u/f85/20/25/62/08/spell_12.png)
+![Spell description](https://user-images.githubusercontent.com/55348946/188267147-ae283847-d258-4575-a0ad-013f76a3fee4.png)
 
 ***
 ### Creature's movement area is divided into separate hexes
 
-![Movement hexes](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_41.gif)
+![Movement hexes](https://user-images.githubusercontent.com/55348946/188267207-cca42499-5c9b-4d95-9ea8-59cf531d9648.gif)
 
 ***
 ### Double hex highlight for "big" creatures
 
-![Hex highlight](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_27.gif)
+![Hex highlight](https://user-images.githubusercontent.com/55348946/188267252-2f1db6cd-972e-488e-85c4-523430abeef8.gif)
 
 ***
 ### Double hex attack highlight
 
-![Breath attack](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_28.gif)
+![Breath attack](https://user-images.githubusercontent.com/55348946/188267270-9f1d93dd-5d77-4989-a9ba-b49d2637cf16.gif)
 
 ***
 ### Recruit troops in well
 
-![Well recruit](https://i85.servimg.com/u/f85/20/25/62/08/well_r11.png)
+![Well recruit](https://user-images.githubusercontent.com/55348946/188267835-21d3aa90-081a-4f1a-98cd-48d3026a8150.png)
 
 <sup>[*]</sup> In the original game the only way to hire creatures was to click each dwelling in castle screen.
 ***
 ### Larger creature counters
 
-![Larger counters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_42.gif)
+![Larger counters](https://user-images.githubusercontent.com/55348946/188267855-703418e7-5788-4366-bd7a-4507ced9fe4c.gif)
 
 ***
 ### Mass spell casting area
 
-![Spell area](https://i85.servimg.com/u/f85/20/25/62/08/spell_10.png)
+![Spell area](https://user-images.githubusercontent.com/55348946/188267866-0c1fcfae-e47d-4f88-9ec7-5d488fb9e2d2.png)
 
 ***
 ### Liches shooting area highlight
 
-![Shooting Liches](https://i85.servimg.com/u/f85/20/25/62/08/lich_s11.png)
+![Shooting Liches](https://user-images.githubusercontent.com/55348946/188268155-c993610b-0df2-4c42-a1d3-45d14745358b.png)
 
 ***
 ### New "Town Portal" spell UI
 
-![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_46.gif) ![Town Portal](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_47.gif)
+![Town Portal](https://user-images.githubusercontent.com/55348946/188268210-abf13020-159c-4d4a-a474-f2b2f3a4e80a.gif) ![Town Portal](https://user-images.githubusercontent.com/55348946/188268220-03df57cd-cae3-478e-8799-c11ef10ad1f6.gif)
+
 
 ***
 ### New button to check hero info in multiple game dialogs
