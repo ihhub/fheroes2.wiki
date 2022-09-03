@@ -6,7 +6,6 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 ![Special Characteristics](https://user-images.githubusercontent.com/55348946/188264403-58e6b1b4-2aef-4970-8d14-6efae756ec27.png)
 
-
 ***
 ### Higher resolution selection
 
@@ -42,7 +41,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Ctrl/Alt/Shift keys for army rearrangement
 
-![Fast rearrangement][https://user-images.githubusercontent.com/55348946/188267046-bb6d0913-f68d-4d26-bd6a-8f152c01fe0d.gif)
+![Fast rearrangement](https://user-images.githubusercontent.com/55348946/188267046-bb6d0913-f68d-4d26-bd6a-8f152c01fe0d.gif)
 
 ***
 ### Buttons for splitting into several equal stacks
