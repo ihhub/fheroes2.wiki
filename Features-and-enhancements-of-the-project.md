@@ -20,7 +20,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Multiple language support
 
-![Language selection](https://i85.servimg.com/u/f85/20/25/62/08/lang10.png)
+![Language selection](https://user-images.githubusercontent.com/55348946/188265200-5ec54b02-747e-4b2d-8a21-a141ac92e1f6.png)
 
 <sup>[*]</sup> Language selection is available for any version of the original game, however assets containing text and voice acting will remain on the native language.
 ***
