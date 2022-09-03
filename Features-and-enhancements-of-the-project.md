@@ -103,33 +103,33 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### New button to check hero info in multiple game dialogs
 
-![Hero Info](https://i85.servimg.com/u/f85/20/25/62/08/hero_i11.png)
+![Hero Info](https://user-images.githubusercontent.com/55348946/188269706-ddf15060-3642-445d-8937-1efb4754953e.png)
 
 ***
 ### Creature upgrade selection buttons
 
-![Upgrade selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_16.gif)
+![Upgrade selection](https://user-images.githubusercontent.com/55348946/188269746-f9da9eda-fb5c-4d08-8b87-c136be93011e.gif)
 
 ***
 ### Extended day counters for cursors
 
-![Cursor counters](https://i85.servimg.com/u/f85/20/25/62/08/7_day_10.png)
+![Cursor counters](https://user-images.githubusercontent.com/55348946/188269761-f986ac8c-9e0b-466c-86f5-a55daf1f6070.png)
 
 <sup>[*]</sup> In the original game counter was limited to 4 days.
 ***
 ### Visited status for multiple objects on an adventure map
 
-![Visited objects](https://i85.servimg.com/u/f85/20/25/62/08/visite11.png)
+![Visited objects](https://user-images.githubusercontent.com/55348946/188269776-03f2a472-20d7-418e-a736-1c624f5bbba1.png)
 
 ***
 ### Kingdom income window in castle screen
 
-![Income window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_48.gif)
+![Income window](https://user-images.githubusercontent.com/55348946/188269799-2987edad-2310-42b7-8508-1a7250ef301f.gif)
 
 ***
 ### New mass spell icons, rendered from the original ones
 
-![Mass spells](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_49.gif)
+![Mass spells](https://user-images.githubusercontent.com/55348946/188269832-c955a0c6-6b4e-4f8e-861f-de95970872ed.gif)
 
 ***
 ### Switch town buttons at construction screen
