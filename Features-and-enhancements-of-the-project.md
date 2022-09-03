@@ -10,12 +10,12 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Higher resolution selection
 
-![Resolution select](https://i85.servimg.com/u/f85/20/25/62/08/untitl10.png)
+![Resolution select](https://user-images.githubusercontent.com/55348946/188264446-90ed058c-911c-4072-91a9-46a9bc4ec22f.png)
 
 ***
 ### New configuration dialog
 
-![Settings](https://user-images.githubusercontent.com/55348946/188264446-90ed058c-911c-4072-91a9-46a9bc4ec22f.png)
+![Settings]((https://user-images.githubusercontent.com/55348946/188264608-19d52995-b941-4983-ac17-367953bc69fc.gif)
 
 ***
 ### Multiple language support
