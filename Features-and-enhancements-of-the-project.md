@@ -37,12 +37,12 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Restart battle in manual mode
 
-![Restart button](https://i85.servimg.com/u/f85/20/25/62/08/restar12.png)
+![Restart button](https://user-images.githubusercontent.com/55348946/188266839-d333dda6-ecbc-4724-aa2e-dd2b4e96d1d0.png)
 
 ***
 ### Ctrl/Alt/Shift keys for army rearrangement
 
-![Fast rearrangement](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_13.gif)
+![Fast rearrangement][https://user-images.githubusercontent.com/55348946/188267046-bb6d0913-f68d-4d26-bd6a-8f152c01fe0d.gif)
 
 ***
 ### Buttons for splitting into several equal stacks
