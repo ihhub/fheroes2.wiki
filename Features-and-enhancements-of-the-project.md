@@ -227,12 +227,12 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Castle flags in a Knight city correspond player's color
 
-![Original flags color](https://i.servimg.com/u/f85/20/25/62/08/ezgif_54.gif) ![fheroes2 new colors](https://i.servimg.com/u/f85/20/25/62/08/ezgif_55.gif)
+![Original flags color](https://user-images.githubusercontent.com/55348946/188312012-6fcde1a9-e619-452b-99b9-e89902356aba.gif) ![fheroes2 new colors](https://user-images.githubusercontent.com/55348946/188311988-32caad51-5973-4f8d-93b8-e707a86bc649.gif)
 
 ***
 ### Castle flags in a Wizard city correspond player's color
 
-![Original flags color](https://user-images.githubusercontent.com/55348946/188312012-6fcde1a9-e619-452b-99b9-e89902356aba.gif) ![fheroes2 new colors](https://user-images.githubusercontent.com/55348946/188311988-32caad51-5973-4f8d-93b8-e707a86bc649.gif)
+![Original flags color](https://user-images.githubusercontent.com/55348946/188312212-334f788c-468d-4ab9-acc7-c28f68cf1d79.gif) ![fheroes2 new colors](https://user-images.githubusercontent.com/55348946/188312229-79523b80-2ba8-464d-8be9-147fd2cedeed.gif)
 
 ***
 ### Fixed flag overlay with tower in Knight castle
