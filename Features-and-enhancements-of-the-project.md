@@ -200,7 +200,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Save file list shows the date each file has been overwritten
 
-![Save file list]![ezgif_67](https://user-images.githubusercontent.com/55348946/188311701-45ae82f1-ce33-4c1e-84de-522d1671e2c8.gif)
+![Save file list](https://user-images.githubusercontent.com/55348946/188311701-45ae82f1-ce33-4c1e-84de-522d1671e2c8.gif)
 
 <sup>[*]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
