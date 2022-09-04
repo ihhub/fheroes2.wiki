@@ -184,45 +184,45 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Fixed multiple objects rendering in Barbarian city
 
-![Barbarian city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_58.gif)
+![Barbarian city](https://user-images.githubusercontent.com/55348946/188311590-1fa9cbac-2aa3-40e4-8823-a7f5e2dee5a7.gif)
 
 ***
 ### Fixed multiple objects rendering in Sorceress city
 
-![Sorceress city](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_57.gif)
+![Sorceress city](https://user-images.githubusercontent.com/55348946/188311620-b7947a89-1316-4059-91fc-e86eb229a310.gif)
 
 <sup>[*]</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
 ***
 ### Show army order during battle
 
-![Army order](https://i85.servimg.com/u/f85/20/25/62/08/order11.png)
+![Army order](https://user-images.githubusercontent.com/55348946/188311670-d191022e-446e-4cc0-b619-5ee69f89b181.png)
 
 ***
 ### Save file list shows the date each file has been overwritten
 
-![Save file list](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_67.gif)
+![Save file list]![ezgif_67](https://user-images.githubusercontent.com/55348946/188311701-45ae82f1-ce33-4c1e-84de-522d1671e2c8.gif)
 
 <sup>[*]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
 ### Move army/artifacts buttons
 
-![Move buttons](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_37.gif)
+![Move buttons](https://user-images.githubusercontent.com/55348946/188311741-cdd2a581-0ecb-4f70-8528-b709c920acd0.gif)
 
 <sup>[*]</sup> In the original game these arrows were just a part of image.
 ***
 ### Added shadow for a spell book at adventure map and battle screens
 
-![Book Shadow](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_70.gif)
+![Book Shadow](https://user-images.githubusercontent.com/55348946/188311761-c5772f48-479f-462d-b628-e8ffad2f67af.gif)
 
 ***
 ### All images of mage guilds are centered in guild spell window
 
-![Sorceress guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_69.gif) ![Knight guild](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_68.gif)
+![Sorceress guild](https://user-images.githubusercontent.com/55348946/188311799-14a94611-c448-4a84-9f28-c4f3bca7f9da.gif) ![Knight guild](https://user-images.githubusercontent.com/55348946/188311818-6ff435df-6700-4e7a-88eb-b83440256aa8.gif)
 
 ***
 ### Extended spell info in hero spell book
 
-![Spell Info](https://i85.servimg.com/u/f85/20/25/62/08/spell_14.png)
+![Spell Info]![spell_14](https://user-images.githubusercontent.com/55348946/188311913-a2dc00eb-44e2-4574-9aa6-340166f0f973.png)
 
 ***
 ### Castle flags in a Knight city correspond player's color
@@ -232,17 +232,17 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Castle flags in a Wizard city correspond player's color
 
-![Original flags color](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_63.gif) ![fheroes2 new colors](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_62.gif)
+![Original flags color](https://user-images.githubusercontent.com/55348946/188312012-6fcde1a9-e619-452b-99b9-e89902356aba.gif) ![fheroes2 new colors](https://user-images.githubusercontent.com/55348946/188311988-32caad51-5973-4f8d-93b8-e707a86bc649.gif)
 
 ***
 ### Fixed flag overlay with tower in Knight castle
 
-![Castle flag overlay](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_64.gif)
+![Castle flag overlay](https://user-images.githubusercontent.com/55348946/188312071-da3c006a-db0b-4bdd-8496-bfac52fa4646.gif)
 
 ***
 ### Size adaptive game scroll bars
 
-![Scrollbars](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_65.gif)
+![Scrollbars](https://user-images.githubusercontent.com/55348946/188312092-d6c6b637-864f-47ed-8446-464aff1df112.gif)
 
 ***
 ### Rewards and bonuses in campaign have detailed info on right click
