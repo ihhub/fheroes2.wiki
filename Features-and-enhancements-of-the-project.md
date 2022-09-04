@@ -134,52 +134,52 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Switch town buttons at construction screen
 
-![Switch town](https://i85.servimg.com/u/f85/20/25/62/08/switch11.png)
+![Switch town](https://user-images.githubusercontent.com/55348946/188310255-aec26c19-ea1f-4405-beae-ba06e3ef4860.png)
 
 ***
 ### Added missing part of a farm in Knight town
 
-![Farm](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_50.gif)
+![Farm](https://user-images.githubusercontent.com/55348946/188310584-451818dd-c422-49ec-96b4-d4d187b28c4d.gif)
 
 <sup>[*]</sup> A shadow from a castle in front of the field was also removed.
 ***
 ### Icon for original or expansion map types
 
-![Icon](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_51.gif)
+![Icon]!(https://user-images.githubusercontent.com/55348946/188310375-d1f28d7c-25a4-46ff-9c7d-d1b519793969.gif)
 
 ***
 ### Added missing part of Captain's Quarters in Barbarian town
 
-![Captain's Quarters](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_59.gif)
+![Captain's Quarters](https://user-images.githubusercontent.com/55348946/188310394-43925189-8447-4ed0-b923-b3df0cf43dd9.gif)
 
 ***
 ### Location within OS and map name could be checked through save file info
 
-![Save file info](https://i85.servimg.com/u/f85/20/25/62/08/save_f11.png)
+![Save file info](https://user-images.githubusercontent.com/55348946/188310420-b27fb52e-a2ec-4d4b-9bcc-a5d554d4275b.png)
 
 ***
 ### Removed bridge for Captain's Quarters in Necromancer town
 
-![Necromancer town](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_61.gif)
+![Necromancer town](https://user-images.githubusercontent.com/55348946/188310470-f928d0c9-30eb-4763-a0c4-3969da2c52af.gif)
 ***
 ### Fixed part of Cavalry sprite being rendered with wrong colors
 
-![Cavalry fix](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_60.gif)
+![Cavalry fix](https://user-images.githubusercontent.com/55348946/188310489-01e4c1c1-fe69-4899-8bb4-1f53e30d5013.gif)
 
 ***
 ### Check hero info during battle
 
-![Hero info window](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_30.gif)
+![Hero info window](https://user-images.githubusercontent.com/55348946/188310520-6a6b382a-4052-462b-9396-e10dfa764e84.gif)
 
 ***
 ### Glowing frame for selected creature or artifact at hero meeting dialog
 
-![OG selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_53.gif) ![Glowing selection](https://i85.servimg.com/u/f85/20/25/62/08/ezgif_52.gif)
+![OG selection](https://user-images.githubusercontent.com/55348946/188310636-dbfaefbc-1e12-4e95-8f52-95061b13c233.gif) ![Glowing selection](https://user-images.githubusercontent.com/55348946/188310651-e2c85acf-9801-45d1-b0aa-8015d4db8035.gif)
 
 ***
 ### Visited Shrine and Witch Hut info shows which skill or spell a hero can study there
 
-![Witch Hut](https://i85.servimg.com/u/f85/20/25/62/08/withc_11.png) ![Shrine](https://i85.servimg.com/u/f85/20/25/62/08/shrine13.png)
+![Witch Hut](https://user-images.githubusercontent.com/55348946/188311383-b2f64988-320e-41e1-a107-a2d8f9a3658a.png) ![Shrine](https://user-images.githubusercontent.com/55348946/188311407-e6351fb0-b555-43f5-92d5-f5533234f596.png)
 
 ***
 ### Fixed multiple objects rendering in Barbarian city
