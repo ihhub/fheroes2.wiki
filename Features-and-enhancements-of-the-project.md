@@ -222,7 +222,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ***
 ### Extended spell info in hero spell book
 
-![Spell Info]![spell_14](https://user-images.githubusercontent.com/55348946/188311913-a2dc00eb-44e2-4574-9aa6-340166f0f973.png)
+![Spell Info](https://user-images.githubusercontent.com/55348946/188311913-a2dc00eb-44e2-4574-9aa6-340166f0f973.png)
 
 ***
 ### Castle flags in a Knight city correspond player's color
