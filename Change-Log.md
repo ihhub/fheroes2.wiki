@@ -1,3 +1,46 @@
+## version 0.9.19 (11 September 2022)
+
+### Release highlights:
+- Polish rendering of objects on Adventure Map
+- Introduce instant finishing of battles and enhanced army exchange mechanics
+- Improve AI to avoid endlessly wandering on one place, correct start resources for them and artifact evaluation
+- Add Campaign difficulty
+- Over _**30**_ bugs are fixed since 0.9.18 release
+
+### Full changelog:
+- add popup dialogs for Well's buttons
+- generate MIN button based on newly added font
+- fix constantly moving AI heroes when they have nothing to do
+- update Polish translation
+- implement some improvements when exchanging an army between heroes
+- show intro videos like in the original game
+- fix messages displayed for captains during battle
+- update Bulgarian translation
+- correct start resources for AI players
+- add a popup dialog for Days spent info within campaign dialog
+- make Artifact evaluation for AI more granular
+- add Difficulty selection for Campaigns
+- add popup dialogs for mage guild and scenario info windows
+- fix rendering of Mine Guardians
+- do not show monsters and campfires on Puzzle screen
+- fix moving AI hero rendering
+- implement instant finishing of battles
+- update Norwegian translation
+- fix incorrect rendering of some icons in The Price of Loyalty campaign windows
+- make "Show terrain penalty" option the default
+- fix double income from captured objects
+- fix the distribution of Mutant Zombies in the Graveyard
+- fix the battle order after bad morale events
+- always use the current color of a unit when toggling auto battle (take the Hypnotize spell into account)
+- speed up file search on case-insensitive file systems
+- optimize Mini-map rendering
+- do not show boats on puzzle image
+- fix a possible crash in UI window
+- fix castle rendering on Mini-map
+- fix Ultimate Artifact placement conditions
+- fix rendering of towns for View Towns spell
+- fix tall object rendering
+
 ## version 0.9.18 (10 August 2022)
 
 ### Release highlights:
