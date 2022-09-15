@@ -39,6 +39,11 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ![Restart button](https://user-images.githubusercontent.com/55348946/188266839-d333dda6-ecbc-4724-aa2e-dd2b4e96d1d0.png)
 
 ***
+### Instant finishing of manual battles
+
+![Finish battle](https://user-images.githubusercontent.com/55348946/190421334-68737241-5d37-4de5-bd52-67b87e70fe04.png)
+
+***
 ### Ctrl/Alt/Shift keys for army rearrangement
 
 ![Fast rearrangement](https://user-images.githubusercontent.com/55348946/188267046-bb6d0913-f68d-4d26-bd6a-8f152c01fe0d.gif)
@@ -250,4 +255,9 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 ![Campaign info window](https://user-images.githubusercontent.com/55348946/188312408-ab57d0e6-3160-4851-a393-406874982cb1.gif)
 
 <sup>[*]</sup> In the original game none of elements have info window.
+***
+### Campaign difficulty selection
+
+![Difficulty](https://user-images.githubusercontent.com/55348946/190420775-887ab8e7-a555-428a-a072-ce41e24dfde3.png)
+
 ***
