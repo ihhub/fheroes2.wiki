@@ -43,6 +43,7 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 ![Finish battle](https://user-images.githubusercontent.com/55348946/190421334-68737241-5d37-4de5-bd52-67b87e70fe04.png)
 
+<sup>[*]</sup> Press **Q** to finish battle in auto mode.
 ***
 ### Ctrl/Alt/Shift keys for army rearrangement
 
