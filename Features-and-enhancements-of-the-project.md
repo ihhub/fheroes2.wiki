@@ -261,4 +261,5 @@ This page is a collection of features and enhancement made in **fheroes2** proje
 
 ![Difficulty](https://user-images.githubusercontent.com/55348946/190420775-887ab8e7-a555-428a-a072-ce41e24dfde3.png)
 
+<sup>[*]</sup> Selected difficulty will effect the result in **High Scores**.
 ***
