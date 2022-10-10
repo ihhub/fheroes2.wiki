@@ -6,7 +6,7 @@
 - Added new button's font to support new as well as add translation for existing buttons in the game
 - Add new proper icons for Petrification spell
 - Add Handicap mode not only for multiplayer games but for single-player as well
-- Over _**30**_ bugs are fixed since 0.9.18 release
+- Over _**30**_ bugs are fixed since 0.9.19 release
 
 ### Full changelog:
 - add Russian and French button translations
