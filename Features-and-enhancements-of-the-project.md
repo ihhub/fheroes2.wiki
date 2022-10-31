@@ -1,5 +1,5 @@
 ## Description
-This page is a collection of features and enhancement made in **fheroes2** project in comparison with the original Heroes of Might and Magic II game. All information presented in this document is subject to change and does not cover every detail presented in the project.
+This page is a collection of features and enhancements made in **fheroes2** project in comparison with the original Heroes of Might and Magic II game. All information presented in this document is subject to change and does not cover every detail presented in the project.
 
 ***
 ### Special characteristics for each creature in creature info window
