@@ -3,7 +3,7 @@
 ### Release highlights:
 - improve AI logic for army distribution and object's priority evaluation
 - add initial support of Android devices
-- update multiple translation related resource generation
+- generate proper UI elements which support translations
 - add Dutch, Hungarian, Czech languages and update multiple existing translations
 - fix multiple issues with logic: missed alliance conditions for campaigns, handicap income formula and etc.
 - add UI options to switch between fullscreen and windowed modes and enabling V-sync for monitors
