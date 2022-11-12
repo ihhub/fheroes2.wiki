@@ -10,6 +10,7 @@
 - Over _**40**_ bugs are fixed since 0.9.20 release
 
 ### Full changelog:
+- do not show any hero status for AI heroes
 - add hotkeys for moving armies between heroes
 - update the Norwegian translation
 - fix monster upgrade cost formula
