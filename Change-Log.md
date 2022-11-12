@@ -1,6 +1,13 @@
 ## version 0.9.21 (12 November 2022)
 
 ### Release highlights:
+- improve AI logic for army distribution and object's priority evaluation
+- add initial support of Android devices
+- update multiple translation related resource generation
+- add Dutch, Hungarian, Czech languages and update multiple existing translations
+- fix multiple issues with logic: missed alliance conditions for campaigns, handicap income formula and etc.
+- add UI options to switch between fullscreen and windowed modes and enabling V-sync for monitors
+- Over _**40**_ bugs are fixed since 0.9.20 release
 
 ### Full changelog:
 - add hotkeys for moving armies between heroes
