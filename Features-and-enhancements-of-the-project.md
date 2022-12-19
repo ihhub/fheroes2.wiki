@@ -81,6 +81,11 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Breath attack](https://user-images.githubusercontent.com/55348946/188267270-9f1d93dd-5d77-4989-a9ba-b49d2637cf16.gif)
 
 ***
+### Attacking damage pop up window
+
+![Damage info](https://user-images.githubusercontent.com/55348946/208454845-9cf5b81b-0e50-4152-8af5-1fc4882e6525.png)
+
+***
 ### Recruit troops in well
 
 ![Well recruit](https://user-images.githubusercontent.com/55348946/188267835-21d3aa90-081a-4f1a-98cd-48d3026a8150.png)
