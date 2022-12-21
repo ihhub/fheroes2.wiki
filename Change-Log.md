@@ -1,6 +1,12 @@
 ## version 1.0.0 (21 December 2022)
 
 ### Release highlights:
+- fix multiple issues with rendering on Windows and rendering speed on Adventure Map
+- make Android version fully playable with all basic features present
+- fix monster, Luck and catapult animations in battle
+- add Scoute AI role and fix multiple issues with AI behavior on Adventure Map
+- expand the range translated buttons and update translations
+- Over _**50**_ bugs are fixed since 0.9.21 release
 
 ### Full changelog:
 - add Ubuntu ARM support
