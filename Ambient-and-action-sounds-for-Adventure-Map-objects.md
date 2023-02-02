@@ -88,14 +88,14 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Water Wheel | + |  
 | Campfire | - |
 | Windmill | + |
-| Artesian Spring |  |
+| Artesian Spring | + |
 | Fountain | + |
 | Water Lake | NA |
-| Watering Hole | NA |
+| Watering Hole | + |
 | River stream | NA |
 | Mines | - | Capturing sound <sup>[1]</sup> |
 | Sawmill | - | Capturing sound <sup>[1]</sup> |
-| Daemon Cave |  |
+| Daemon Cave | + |
 | Shrine (level 1) | + |
 | Shrine (level 2) | + |
 | Shrine (level 3) | + |
