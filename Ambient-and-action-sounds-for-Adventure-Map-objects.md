@@ -80,7 +80,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Shipwreck |  |
 | Derelict Ship |  |
 | Coast | NA |
-| Oracle | - |
+| Oracle | + |
 | Stoneliths | + |
 | Volcano (unused for now) | NA |
 | Lava Pool | NA |
