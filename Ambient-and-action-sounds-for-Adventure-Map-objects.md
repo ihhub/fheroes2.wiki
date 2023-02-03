@@ -8,6 +8,11 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Shipwreck | 01 |
 | Derelict Ship | 01 |
 | Rock | + |
+| Sirens | - |
+| Mermaid | - |
+| Whirlpool | - |
+| Shipwreck survivor | - |
+| Magellan's maps | - |
 | Coast | 02 |
 | Oracle | 03 |
 | Stoneliths | 04 |
@@ -89,6 +94,12 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Buoy |  | 
 | Shipwreck |  |
 | Derelict Ship |  |
+| Rock | NA |
+| Sirens | + |
+| Mermaid | + |
+| Whirlpool | + |
+| Shipwreck survivor | + |
+| Magellan's maps | + |
 | Coast | NA |
 | Oracle | + |
 | Stoneliths | + |
