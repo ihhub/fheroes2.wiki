@@ -39,40 +39,49 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Archer House | 25 |
 | Freeman's Foundry | 26 |
 | Volcano | 27 |
-| Tree of Knowledge |  |
-| Watch Tower |  |
-| Tree House |  |
-| Dragon City |  |
-| Lighthouse |  |
-| Standing Stones |  |
-| Idol |  |
+| Tree of Knowledge | - |
+| Watch Tower | - |
+| Tree House | - |
+| Dragon City | - |
+| Lighthouse | - |
+| Standing Stones | - |
+| Idol | - |
 | Sign | N.A. |
-| Mercenary Camp |  |
-| Witch Doctor's Hut |  |
-| Observation Tower |  |
-| Gazebo |  |
-| Fort |  |
-| Wagon Camp |  |
-| Magic Well |  |
-| Obelisk |  |
-| Graveyard |  |
-| Alchemist's Tower |  |
-| Tree City |  |
-| Halfling Hole |  |
-| Barrow Mounds |  |
-| Faerie Ring |  |
-| Earth Summoning Altar |  |
-| Air Summoning Altar |  |
-| Water Summoning Altar |  |
-| Fire Summoning Altar |  |
-| Tent |  |
-| Barrier |  |
-| Stables |  |
-| Jail |  |
-| Hut of the Magi |  |
-| Eye of the Magi |  |
-| Cave |  |
-| Lean-To |  |
+| Mercenary Camp | - |
+| Witch Hut | - |
+| Observation Tower | - |
+| Gazebo | - |
+| Fort | - |
+| Wagon Camp | - |
+| Magic Well | - |
+| Obelisk | - |
+| Graveyard | - |
+| Alchemist's Tower | - |
+| Tree City | - |
+| Halfling Hole | - |
+| Barrow Mounds | - |
+| Faerie Ring | - |
+| Earth Summoning Altar | - |
+| Air Summoning Altar | - |
+| Water Summoning Altar | - |
+| Fire Summoning Altar | - |
+| Tent | - |
+| Barrier | - |
+| Stables | - |
+| Jail | - |
+| Hut of the Magi | - |
+| Eye of the Magi | - |
+| Cave | - |
+| Lean-To | - |
+| Sphinx | - |
+| Oasis | - |
+| Wagon | - |
+| Troll Bridge | - |
+| City of the dead | - |
+| Excavation | - |
+| Pyramid | - | 
+| Temple | - |
+| Xanadu | - |
 
 | Object name | Action Sound | Comment |
 | ----------- | ------------ | ------------ |
@@ -120,7 +129,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Witch Doctor's Hut | + |
 | Observation Tower | + |
 | Gazebo | + |
-| Fort | + |
+| Fort | - |
 | Wagon Camp | + |
 | Magic Well | + |
 | Obelisk | + |
@@ -140,5 +149,14 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Jail | + |
 | Hut of the Magi | - |
 | Eye of the Magi | - |
-| Cave |  |
-| Lean-To |  |
+| Cave | + |
+| Lean-To | + |
+| Sphinx | + |
+| Oasis | + |
+| Wagon | + |
+| Troll Bridge | + |
+| City of the dead | + |
+| Excavation | + |
+| Pyramid | + | 
+| Temple | + |
+| Xanadu | + |
