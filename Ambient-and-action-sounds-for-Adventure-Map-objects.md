@@ -91,9 +91,9 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 
 | Object name | Action Sound | Comment |
 | ----------- | ------------ | ------------ |
-| Buoy |  | 
-| Shipwreck |  |
-| Derelict Ship |  |
+| Buoy | + | 
+| Shipwreck | + |
+| Derelict Ship | + |
 | Rock | NA |
 | Sirens | + |
 | Mermaid | + |
