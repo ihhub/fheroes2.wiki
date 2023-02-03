@@ -7,6 +7,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Buoy | 00 | 
 | Shipwreck | 01 |
 | Derelict Ship | 01 |
+| Rock | + |
 | Coast | 02 |
 | Oracle | 03 |
 | Stoneliths | 04 |
