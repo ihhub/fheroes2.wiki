@@ -1,7 +1,7 @@
 ## version 1.0.1 (08 February 2023)
 
 ### Release highlights:
-- fix many monster and spell animations animation even over the original game
+- fix many monster and spell animations in battle, even those present the original game
 - add fh2 Toolset for Android devices to help to setup the game and also to manage save files
 - speed up rendering in multiple places within the game
 - update multiple translations and fully rework Russian font for buttons
