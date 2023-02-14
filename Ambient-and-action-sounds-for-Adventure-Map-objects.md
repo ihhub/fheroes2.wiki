@@ -55,6 +55,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Sign | N.A. |
 | Mercenary Camp | - |
 | Witch Hut | - |
+| Witch Doctor's Hut | - |
 | Observation Tower | - |
 | Gazebo | - |
 | Fort | - |
@@ -140,6 +141,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Idol | + |
 | Sign | - |
 | Mercenary Camp | + |
+| Witch Hut | + |
 | Witch Doctor's Hut | + |
 | Observation Tower | + |
 | Gazebo | + |
