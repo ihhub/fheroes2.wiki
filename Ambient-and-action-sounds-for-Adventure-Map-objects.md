@@ -89,6 +89,7 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Temple | - |
 | Xanadu | - |
 | Hill fort | - |
+| Magic Garden | - |
 
 | Object name | Action Sound | Comment |
 | ----------- | ------------ | ------------ |
@@ -174,3 +175,4 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Temple | + |
 | Xanadu | + |
 | Hill fort | - |
+| Magic Garden | + |
