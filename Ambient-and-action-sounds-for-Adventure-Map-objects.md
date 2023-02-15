@@ -155,15 +155,15 @@ All sounds in the game are 8-bit Mono (1 channel) with frequency of 22050 Hz. Th
 | Halfling Hole | + |
 | Barrow Mounds | - |
 | Faerie Ring | + |
-| Earth Summoning Altar | - |
-| Air Summoning Altar | - |
-| Water Summoning Altar | - |
-| Fire Summoning Altar | - |
+| Earth Summoning Altar | + |
+| Air Summoning Altar | + |
+| Water Summoning Altar | + |
+| Fire Summoning Altar | + |
 | Tent | + |
 | Barrier | - |
 | Stables | + |
 | Jail | + |
-| Hut of the Magi | - |
+| Hut of the Magi | + |
 | Eye of the Magi | - |
 | Cave | + |
 | Lean-To | + |
