@@ -169,9 +169,9 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Captain's Quarters](https://user-images.githubusercontent.com/55348946/188311479-26d81860-2c61-41ce-8461-68f725c78d0e.gif)
 
 ***
-### Location within OS and map name could be checked through save file info
+### Map name, game progress in days and location within OS could be checked through save file info
 
-![Save file info](https://user-images.githubusercontent.com/55348946/188310420-b27fb52e-a2ec-4d4b-9bcc-a5d554d4275b.png)
+![Save file info (2)](https://user-images.githubusercontent.com/55348946/227183289-53ac244a-5d89-438d-86cc-ba25b5ff713f.png)
 
 ***
 ### Removed bridge for Captain's Quarters in Necromancer town
