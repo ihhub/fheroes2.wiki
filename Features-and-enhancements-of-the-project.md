@@ -211,7 +211,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Added missing part of Captain's Quarters in Sorceress town
 
-![Captain's Quarters](https://user-images.githubusercontent.com/55348946/227188530-72825d00-a3d6-4235-8eba-aabd9383c878.png)
+![Captain's Quarters](https://user-images.githubusercontent.com/55348946/227188959-332f7a92-5ffa-49b0-9f13-0fed2e0ac013.gif)
 
 ***
 ### Show army order during battle
