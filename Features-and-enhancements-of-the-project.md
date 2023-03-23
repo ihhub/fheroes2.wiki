@@ -209,6 +209,11 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 
 <sup>[*]</sup> Note, that water was always rendered in the corner in the original game, even if town had no access to ocean.
 ***
+### Added missing part of Captain's Quarters in Sorceress town
+
+![Captain's Quarters](https://user-images.githubusercontent.com/55348946/227188530-72825d00-a3d6-4235-8eba-aabd9383c878.png)
+
+***
 ### Show army order during battle
 
 ![Army order](https://user-images.githubusercontent.com/55348946/188311670-d191022e-446e-4cc0-b619-5ee69f89b181.png)
