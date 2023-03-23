@@ -86,6 +86,11 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Damage info](https://user-images.githubusercontent.com/55348946/208454845-9cf5b81b-0e50-4152-8af5-1fc4882e6525.png)
 
 ***
+### Attacking spell damage pop up window
+
+![Spell damage info](https://user-images.githubusercontent.com/55348946/227178904-5d447a6f-ada6-4f0e-be10-2a672395c2fa.png)
+
+***
 ### Recruit troops in well
 
 ![Well recruit](https://user-images.githubusercontent.com/55348946/188267835-21d3aa90-081a-4f1a-98cd-48d3026a8150.png)
@@ -110,7 +115,6 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ### New "Town Portal" spell UI
 
 ![Town Portal](https://user-images.githubusercontent.com/55348946/188268210-abf13020-159c-4d4a-a474-f2b2f3a4e80a.gif) ![Town Portal](https://user-images.githubusercontent.com/55348946/188268220-03df57cd-cae3-478e-8799-c11ef10ad1f6.gif)
-
 
 ***
 ### New button to check hero info in multiple game dialogs
