@@ -14,7 +14,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### New configuration dialog
 
-![Settings](![image](https://user-images.githubusercontent.com/55348946/227176185-566eb901-8b4e-42cb-b04c-71cc3e3b601f.png))
+![Settings](https://user-images.githubusercontent.com/55348946/227176346-90caaa02-143a-4a9e-a484-ef178f2c6c1c.png)
 
 ***
 ### Multiple language support
