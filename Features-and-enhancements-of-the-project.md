@@ -280,6 +280,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### New icon for Medusa's petrification ability
 
-![Small icon](https://user-images.githubusercontent.com/55348946/227197177-3a5793d6-a427-4649-bdcb-c626c528da50.gif) ![ezgif com-resize (3)](https://user-images.githubusercontent.com/55348946/227198706-e0a62b8d-fec1-4f4c-b45e-b4ea51fe3c76.gif)
+![Small icon](https://user-images.githubusercontent.com/55348946/227197177-3a5793d6-a427-4649-bdcb-c626c528da50.gif) ![ezgif com-crop](https://user-images.githubusercontent.com/55348946/227199898-1516b369-10bd-456b-88a7-003f27fbc50b.gif)
+
 
 ***
