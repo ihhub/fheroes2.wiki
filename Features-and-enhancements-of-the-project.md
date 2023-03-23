@@ -278,3 +278,8 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 
 <sup>[*]</sup> Selected difficulty will effect the result in **High Scores**.
 ***
+### New icon for Medusa's petrification ability
+
+![Small icon](https://user-images.githubusercontent.com/55348946/227197177-3a5793d6-a427-4649-bdcb-c626c528da50.gif)![Petrification fh2](https://user-images.githubusercontent.com/55348946/227197285-219b9b94-c7ee-477b-a7eb-d60380b5d0a9.png)
+
+***
