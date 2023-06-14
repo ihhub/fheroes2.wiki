@@ -1,6 +1,11 @@
-## version 1.0.5 (13 June 2023)
+## version 1.0.5 (14 June 2023)
 
 ### Release highlights:
+- Speed up rendering during battles and reduce resource usage while playing sounds
+- Fix the logic and passabilities with some objects on the Adventure Map
+- Add text input blinking and polish dozen of UI elements
+- Fix many issues with AI logic on the Adventure Map and castle defensive strategy
+- Over _**30**_ bugs are fixed since 1.0.4 release
 
 ### Full changelog:
 - improve AI castle defensive strategy on Adventure Map
