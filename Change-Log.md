@@ -4,7 +4,7 @@
 - Speed up rendering during battles and reduce resource usage while playing sounds
 - Fix the logic and passabilities with some objects on the Adventure Map
 - Add text input blinking and polish dozen of UI elements
-- Fix many issues with AI logic on the Adventure Map and castle defensive strategy
+- Fix many issues with AI logic on the Adventure Map and improve their castle defensive strategy
 - Over _**30**_ bugs are fixed since 1.0.4 release
 
 ### Full changelog:
