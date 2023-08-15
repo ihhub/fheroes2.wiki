@@ -6,7 +6,7 @@
 - Fix event handling and fog discovery by human and AI heroes
 - Expand Android Toolset to support importing and exporting save files
 - Add terrain brush functionality into Map Editor (accessible only for developers at the moment)
-- Over _**40**_ bugs are fixed since 1.0.6 release
+- Over _**40**_ bugs have been fixed since 1.0.6 release
 
 ### Full changelog:
 - properly update uncovered fog with all hero actions
