@@ -1,8 +1,8 @@
 ## version 1.0.8 (11 September 2023)
 
 ### Release highlights:
-- Enhance the functionality of Load/Save file window
-- Improve the AI behavior during battles
+- Enhance functionality of Load/Save file window
+- Improve AI behavior during battles
 - Expand translation coverage including vertical buttons, missing window titles and font letters
 - Implement terrain transitions in the Editor (accessible only for developers at the moment)
 - Limit the AI's Dimension Door spell usage based on the selected map difficulty
