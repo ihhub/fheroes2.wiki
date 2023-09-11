@@ -5,6 +5,7 @@
 - Improve the AI behavior during battles
 - Expand translation coverage including vertical buttons, missing window titles and font letters
 - Implement terrain transitions in the Editor (accessible only for developers at the moment)
+- AI heroes are limited in Dimension Door spell usage based on a chosen map difficulty
 - Over _**50**_ bugs have been fixed since 1.0.7 release
 
 ### Full changelog:
