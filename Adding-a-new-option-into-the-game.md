@@ -8,7 +8,7 @@ There are many ideas how to improve the game and add new content. The ideas can 
 
 4. Each feature must have **icons** representing the state of the feature. For example:
 
-![image](https://user-images.githubusercontent.com/19829520/166140415-10466eec-0599-4dda-aa9c-c59a9a5d8d67.png)
+![image](https://github.com/ihhub/fheroes2/assets/19829520/15cb55b5-af81-4828-8a3a-bee19f269609)
 
 Existing icons must not be reused especially within a dialog where the same icons are already in use. A sketch for the new feature must be proposed and how to implement it. The new icons can be generated on the fly using the game engine capabilities.
 
