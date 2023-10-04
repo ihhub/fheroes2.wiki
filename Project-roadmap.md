@@ -7,8 +7,8 @@ All information presented in this document could be changed based on development
 | In-game map editor | 1.1-1.2 | end of 2023 | Built-in map editor with new license-free map format which includes more features than the original editor |
 | "Resurrection" expansion | 1.3-1.x | 2024 | Full-scale separate expansion introducing new in-game features, items, objects and creatures based on a new campaign |
 | Online multiplayer support | 1.4-1.x | 2024 | Local network multiplayer and online multiplayer with lobby across all devices |
-| Updater | 1.x | TBA| New version detection and notification |
 | OpenGL and DirectX | 1.5 | TBA | Add OpenGL and DirectX support for further performance boost |
 | Touchscreen UI | 1.5 | TBA | UI revamp for touchscreen devices |
+| Updater | 1.x | TBA| New version detection and notification |
 | UTF-8 support | TBD | TBA | UTF-8 support for wider range of supported languages |
 | Modding | TBD | TBA | Modding which allows to add / modify / remove multiple objects / monsters / heroes / spells and etc. |
