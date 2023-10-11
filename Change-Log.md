@@ -4,7 +4,7 @@
 - Improve the AI logic regarding spells and monster positioning on the battlefield as well as path planning logic on the Adventure Map
 - Add the ability to confirm actions in battle for touch devices
 - Use the "continue movement" button on the Adventure Map to interact with an object a hero is standing on
-- Make the AI easier on lower difficulties
+- Make the AI easier on low difficulties
 - Implement roads, streams, monsters and heroes placement in the Editor (accessible only for developers at the moment)
 - Update settings on the Adventure Map
 - Expand the Hot Keys window
