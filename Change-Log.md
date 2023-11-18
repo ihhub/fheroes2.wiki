@@ -1,6 +1,11 @@
 ## version 1.0.10 (18 November 2023)
 
 ### Release highlights:
+- Teach AI to use marketplaces to boost their castle development and improve AI decision making logic during battles
+- Add erase tool, artifact and treasure placement in the Editor, and implement possibility to add new future heroes (accessible only for developers at the moment)
+- Rework multiple dialogs, fix and speed up several rendering issues
+- Add new hero action button icon
+- Over _**30**_ issues have been closed since the 1.0.9 release
 
 ### Full changelog:
 - update Russian translation
