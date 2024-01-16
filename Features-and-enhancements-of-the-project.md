@@ -93,7 +93,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Recruit troops in well
 
-![Well recruit](https://user-images.githubusercontent.com/55348946/188267835-21d3aa90-081a-4f1a-98cd-48d3026a8150.png)
+![Well recruit](https://github.com/ihhub/fheroes2/assets/55348946/82c6ed8f-671b-4df9-83f0-41de4de76b48)
 
 <sup>[*]</sup> In the original game the only way to hire creatures was to click each dwelling in castle screen.
 ***
