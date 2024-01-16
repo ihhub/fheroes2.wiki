@@ -219,9 +219,9 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Army order](https://user-images.githubusercontent.com/55348946/188311670-d191022e-446e-4cc0-b619-5ee69f89b181.png)
 
 ***
-### Save file list shows the date each file has been overwritten
+### Extended save file list shows the date each file has been overwritten
 
-![Save file list](https://user-images.githubusercontent.com/55348946/188311701-45ae82f1-ce33-4c1e-84de-522d1671e2c8.gif)
+![Save file list](https://github.com/ihhub/fheroes2/assets/55348946/6e0067fd-b446-4277-9118-a0654d30e3ba)
 
 <sup>[*]</sup> Fheroes2 also allows to delete files and wheel scroll list.
 ***
