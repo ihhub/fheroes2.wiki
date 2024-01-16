@@ -32,7 +32,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Instant battle option
 
-![Instant battle switch](https://user-images.githubusercontent.com/55348946/208443186-a31db24d-6bac-4ac9-bfcf-de8618dc2d5e.gif)
+![Instant battle switch](https://github.com/ihhub/fheroes2/assets/55348946/97f32166-2795-4819-b979-a4e02ddff181)
 
 ***
 ### Restart battle in manual mode
