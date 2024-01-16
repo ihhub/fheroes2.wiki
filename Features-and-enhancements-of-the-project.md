@@ -26,7 +26,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Hot keys list
 
-![Hot keys]((https://github.com/ihhub/fheroes2/assets/55348946/31c99f75-bd81-45a7-9ff1-ddad6df90676)
+![Hot keys](https://github.com/ihhub/fheroes2/assets/55348946/31c99f75-bd81-45a7-9ff1-ddad6df90676)
 
 <sup>[*]</sup> It's also possible to re-assign hot-keys.
 ***
