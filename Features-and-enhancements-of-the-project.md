@@ -282,5 +282,9 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 
 ![Small icon](https://user-images.githubusercontent.com/55348946/227197177-3a5793d6-a427-4649-bdcb-c626c528da50.gif) ![ezgif com-crop](https://user-images.githubusercontent.com/55348946/227199898-1516b369-10bd-456b-88a7-003f27fbc50b.gif)
 
+***
+### Battle only mode
+
+![Battle only mode](https://github.com/ihhub/fheroes2/assets/55348946/15a24df9-3dce-4ee1-845f-87540df8997d)
 
 ***
