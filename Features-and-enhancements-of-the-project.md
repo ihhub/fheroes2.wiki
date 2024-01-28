@@ -274,7 +274,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Campaign difficulty selection
 
-![Difficulty](https://user-images.githubusercontent.com/55348946/190420775-887ab8e7-a555-428a-a072-ce41e24dfde3.png)
+![Difficulty](https://github.com/ihhub/fheroes2/assets/55348946/0ab9bd0e-4740-4a5e-9b66-23bbc082a17d)
 
 <sup>[*]</sup> Selected difficulty will effect the result in **High Scores**.
 ***
