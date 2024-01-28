@@ -268,7 +268,8 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Rewards and bonuses in campaign have detailed info on right click
 
-![Campaign info window](https://user-images.githubusercontent.com/55348946/188312408-ab57d0e6-3160-4851-a393-406874982cb1.gif)
+![Campaign info window](https://github.com/ihhub/fheroes2/assets/55348946/4961da5a-720d-41b6-b187-ebeca4beae76)
+
 
 <sup>[*]</sup> In the original game none of elements have info window.
 ***
