@@ -288,3 +288,8 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Battle only mode](https://github.com/ihhub/fheroes2/assets/55348946/15a24df9-3dce-4ee1-845f-87540df8997d)
 
 ***
+### Spells are grayed, when conditions for use are not met
+
+![grayed spells](https://github.com/ihhub/fheroes2/assets/55348946/7b8ac74e-ff7a-49b2-881b-7a66191c14cf)
+
+***
