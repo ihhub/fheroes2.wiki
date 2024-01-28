@@ -9,7 +9,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Higher resolution selection
 
-![Resolution select](https://user-images.githubusercontent.com/55348946/188264446-90ed058c-911c-4072-91a9-46a9bc4ec22f.png)
+![Resolution select](https://github.com/ihhub/fheroes2/assets/55348946/42e29267-b1f6-41b8-9232-9270e94579ea)
 
 ***
 ### New configuration dialog
