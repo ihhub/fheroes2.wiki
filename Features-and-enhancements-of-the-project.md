@@ -24,6 +24,12 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 
 <sup>[*]</sup> Language selection is available for any version of the original game, however assets containing text and voice acting will remain on the initial language.
 ***
+### Size adaptive buttons
+
+![Adaptive buttons](https://github.com/ihhub/fheroes2/assets/55348946/d3e78010-ccfc-43f9-8d3d-16e269e6d52f)
+
+<sup>[*]</sup> Some translations require larger buttons.
+***
 ### Hot keys list
 
 ![Hot keys](https://github.com/ihhub/fheroes2/assets/55348946/31c99f75-bd81-45a7-9ff1-ddad6df90676)
