@@ -183,6 +183,11 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Cavalry fix](https://user-images.githubusercontent.com/55348946/188310489-01e4c1c1-fe69-4899-8bb4-1f53e30d5013.gif)
 
 ***
+### Added missing part of Phoenix Red Tower
+
+![Red Tower](https://github.com/ihhub/fheroes2/assets/55348946/408fa43f-b4bd-4109-8d45-3e2229638c1e)
+
+***
 ### Check hero info during battle
 
 ![Hero info window](https://user-images.githubusercontent.com/55348946/188310520-6a6b382a-4052-462b-9396-e10dfa764e84.gif)
