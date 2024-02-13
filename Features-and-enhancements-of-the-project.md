@@ -52,6 +52,11 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 
 <sup>[*]</sup> Press **Q** to finish the battle in auto mode.
 ***
+### Auto battle confirmation/interruption dialogs
+
+![Auto battle dialog](https://github.com/ihhub/fheroes2/assets/55348946/c9bc815c-f871-4ab9-a88c-415a6e349f07)
+
+***
 ### Ctrl/Alt/Shift keys for army rearrangement
 
 ![Fast rearrangement](https://user-images.githubusercontent.com/55348946/188267046-bb6d0913-f68d-4d26-bd6a-8f152c01fe0d.gif)
