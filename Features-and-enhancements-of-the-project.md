@@ -185,7 +185,7 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ***
 ### Added missing part of Phoenix Red Tower
 
-![Red Tower](https://github.com/ihhub/fheroes2/assets/55348946/408fa43f-b4bd-4109-8d45-3e2229638c1e)
+![Red Tower](https://github.com/ihhub/fheroes2/assets/55348946/3bd6cc1d-f82b-428c-bf89-dfe7aea247d6)
 
 ***
 ### Check hero info during battle
