@@ -86,6 +86,12 @@ This page is a collection of features and enhancements made in **fheroes2** proj
 ![Damage info](https://user-images.githubusercontent.com/55348946/208454845-9cf5b81b-0e50-4152-8af5-1fc4882e6525.png)
 
 ***
+### Multiple windows and dialogs adapted for "Evil" interface type 
+
+![New Evil Windows](https://github.com/ihhub/fheroes2/assets/55348946/1381fa47-94dc-4ad2-accc-48923a813841)
+
+<sup>[*]</sup> In the original game they all were only in "good" (brown) colors.
+***
 ### Attacking spell damage pop up window
 
 ![Spell damage info](https://user-images.githubusercontent.com/55348946/227178904-5d447a6f-ada6-4f0e-be10-2a672395c2fa.png)
