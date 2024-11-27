@@ -1,9 +1,9 @@
 ## version 1.1.4 (27 November 2024)
 
 ### Release highlights:
-- Fix passability logic on the Adventure Map for several objects
+- Fix passability logic for several objects on the Adventure Map
 - Improve AI behavior during battles
-- Add Virtual numpad support and new Lean-To object variant
+- Add Virtual numpad support and a new Lean-To object variant
 - Over _**20**_ issues have been closed since the 1.1.3 release
 
 ### Full changelog:
