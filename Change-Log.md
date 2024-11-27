@@ -1,3 +1,32 @@
+## version 1.1.4 (27 November 2024)
+
+### Release highlights:
+- Fix passability logic on the Adventure Map for several objects
+- Improve AI behavior during battles
+- Add Virtual numpad support and new Lean-To object variant
+- Over _**20**_ issues have been closed since the 1.1.3 release
+
+### Full changelog:
+- add Virtual Numpad support for integer inputs
+- add new Lean-To object variant
+- update the Czech translation
+- add Belarusian language support for the Virtual Keyboard
+- improve & speed up the translation-related logic
+- update the German translation related to the Price of Loyalty Campaign
+- update the Swedish translation
+- update initial passability logic
+- fix the attack value estimation for a Hypnotized unit with the ALL_ADJACENT_CELL_MELEE_ATTACK ability
+- improve the retreat logic for archers
+- update the Portuguese Translation
+- fix overlapping text in the High Scores dialog
+- add support of Evil interface for the Scenario Information dialog
+- fix the penalty calculation for enemy units that can evade the engagement during battle
+- fix passability for several objects on maps made the original Editor
+- center Magic Book artifact on the Adventure Map
+- speed up ICN image decoding
+- do not download the wing32.dll for HoMM2 demo version
+- add u with two dots to buttons and translate and improve German buttons
+
 ## version 1.1.3 (23 October 2024)
 
 ### Release highlights:
