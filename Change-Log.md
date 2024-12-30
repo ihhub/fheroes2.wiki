@@ -1,4 +1,4 @@
-## version 1.1.4 (30 December 2024)
+## version 1.1.5 (30 December 2024)
 
 ### Release highlights:
 - Add new variants of the Observation Tower and Stone Liths objects on the Adventure Map
