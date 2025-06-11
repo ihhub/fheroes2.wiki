@@ -5,6 +5,7 @@
 - Add the Black Cat and Barrel objects
 - Update rendering of spells in battles and fix several rendering issues
 - Improve performance for the Editor and language support
+- Bundle several maps with fheroes2
 - Over _**30**_ issues have been closed since the 1.1.8 release
 
 ### Full changelog:
