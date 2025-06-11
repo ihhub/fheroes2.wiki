@@ -1,6 +1,11 @@
 ## version 1.1.9 (10 June 2025)
 
 ### Release highlights:
+- Add the ability to set owner color for capturable objects in the Editor
+- Add the Black Cat and Barrel objects
+- Update rendering of spells in battles and fix several rendering issues
+- Improve performance for the Editor and language support
+- Over _**30**_ issues have been closed since the 1.1.8 release
 
 ### Full changelog:
 - update the Swedish translation
