@@ -1,7 +1,13 @@
 ## version 1.1.12 (09 November 2025)
 
 ### Release highlights:
-
+- Add initial support of Random Map Generator
+- Add a button to toggle on/off all skills or monsters in the Editor dialogs
+- Add basic support of iOS version of the engine
+- Make multiple AI improvements on the Adventure Map and during battles
+- Change Turn Order dialog position for high resolutions
+- Add many new buttons and popup dialogs
+- Over _**50**_ issues have been closed since the 1.1.11 release
 
 ### Full changelog:
 - add a hot key modifier to move hero portrait to the top of the heroes list
