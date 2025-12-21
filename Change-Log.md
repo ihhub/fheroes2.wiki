@@ -1,4 +1,4 @@
-## version 1.1.12 (09 November 2025)
+## version 1.1.13 (21 December 2025)
 
 ### Release highlights:
 - Improve Random Map Generator capabilities and stability
