@@ -6,7 +6,7 @@
 - Add the battle option to highlight a creature's movement area
 - Add new variants of Abandoned Mines
 - Add multi-language support for maps
-- Over _**30**_ issues have been closed since the 1.1.12 release
+- Over _**30**_ issues have been closed since the 1.1.13 release
 
 ### Full changelog:
 - fix hero removal leftovers from the map in the Editor
