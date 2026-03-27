@@ -1,3 +1,6 @@
+# Warning
+This is an outdated version of the document. Open [this page](https://github.com/ihhub/fheroes2/blob/master/docs/GAME_IMPROVEMENTS.md) for the latest updates.
+
 ## Description
 This page is a collection of features and enhancements made in **fheroes2** project in comparison with the original Heroes of Might and Magic II game. All information presented in this document is subject to change and does not cover every detail presented in the project.
 
